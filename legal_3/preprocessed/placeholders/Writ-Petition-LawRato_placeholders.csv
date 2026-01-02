@@ -1,0 +1,34 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+192,196,....,"F INDIA
+ORIGINAL JURISDICTION
+CIVIL WRIT PETITION NO . OF 2005
+IN THE MATTER OF","Petitioner
+versus
+....Respondents
+PETITION UNDER ARTICLE OF THE CONSTITUTION OF",BLANK,0.4,{{BLANK_1}}
+214,218,....,"DICTION
+CIVIL WRIT PETITION NO . OF 2005
+IN THE MATTER OF
+....Petitioner
+versus","Respondents
+PETITION UNDER ARTICLE OF THE CONSTITUTION OF
+INDIA FOR ISSUANCE OF",BLANK,0.4,{{BLANK_2}}
+862,866,....,"In the above premises, it is prayed that this Hon'ble Court may be
+pleased: (i)","(ii) to pass such other orders and further orders as may be deemed
+necessary on",BLANK,0.4,{{BLANK_3}}
+1884,1888,....,"HE SUPREME COURT OF INDIA
+ORIGINAL JURISDICTION
+CIVIL WRIT PETITION NO. OF 2005","Petitioner
+Versus
+....Respondent
+P A P E R - B O O K
+FOR INDEX KINDLY SEE INSIDE",BLANK,0.4,{{BLANK_4}}
+1906,1910,....,"DIA
+ORIGINAL JURISDICTION
+CIVIL WRIT PETITION NO. OF 2005
+....Petitioner
+Versus","Respondent
+P A P E R - B O O K
+FOR INDEX KINDLY SEE INSIDE
+FILED BY:
+(ADVOCATE F",ADVOCATE,0.95,{{ADVOCATE_1}}

@@ -1,0 +1,52 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+41,54,_____________,BEFORE THE HON'BLE JMFC/CITY CIVIL COURT,"AT _______________,
+Suit no.______ of 20_____
+Mr. ABC S/o DEF )
+Aged about ……. Y",NAME,0.95,{{NAME_1}}
+57,72,_______________,"BEFORE THE HON'BLE JMFC/CITY CIVIL COURT
+_____________AT",",
+Suit no.______ of 20_____
+Mr. ABC S/o DEF )
+Aged about ……. Years, )
+Occ: Servi",NAME,0.95,{{NAME_2}}
+82,88,______,"FORE THE HON'BLE JMFC/CITY CIVIL COURT
+_____________AT _______________,
+Suit no.","of 20_____
+Mr. ABC S/o DEF )
+Aged about ……. Years, )
+Occ: Service/Business )
+R/",NAME,0.95,{{NAME_3}}
+94,99,_____,"'BLE JMFC/CITY CIVIL COURT
+_____________AT _______________,
+Suit no.______ of 20","Mr. ABC S/o DEF )
+Aged about ……. Years, )
+Occ: Service/Business )
+R/o _________",NAME,0.95,{{NAME_4}}
+170,186,________________,"f 20_____
+Mr. ABC S/o DEF )
+Aged about ……. Years, )
+Occ: Service/Business )
+R/o",")
+Mob: ……………………….. )
+….…………Plaintiff
+Versus
+Mr. XXX S/o YYY )
+Aged about ……. Ye",NAME,0.95,{{NAME_5}}
+301,317,________________,"ff
+Versus
+Mr. XXX S/o YYY )
+Aged about ……. Years, )
+Occ: Service/Business )
+R/o",")
+Mob: ……………………….. )
+…………Defendants
+MAY IT PLEASE YOU HONOUR;
+The Plaintiff abo",NAME,0.95,{{NAME_6}}
+2606,2609,___,"s true to my
+own knowledge.
+Solemnly declared at Mumbai )
+Dated this day of , 20",")
+, 20 )
+Plaintiff
+Interpreted & Explained by me
+Advocate for Plaintiff",DATE,0.95,{{DATE_1}}

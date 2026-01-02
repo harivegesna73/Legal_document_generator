@@ -1,0 +1,39 @@
+LEGAL NOTICE FOR BREACH OF TRUST
+REGD.A.D.
+SUB.: LEGAL NOTICE
+To,
+{{BLANK_1}}
+Dear Sir/Madam,
+Pursuant to the instructions from and on behalf of my client
+{{BLANK_2}}, through its {{BLANK_3}}, I do hereby serve you with
+the following Legal Notice: -
+1- That my client is a {{BLANK_4}} firm/individual under the name and style of
+M/s {{BLANK_5}}.
+2- That my client is engaged in the business of {{DATE_1}} of the {{DATE_2}} etc.
+3- That my client had by way of contract dated {{DATE_3}} entrusted my client's
+goods/products in your warehouse which were to be returned to my client on
+payment of a stipulated sum of money.
+4- That you have wrongfully sold more than half of my client's products/goods
+that you were entrusted to keep safely in your warehouse and this is where the
+cause of action arises.
+5- That in spite of acknowledging the payment of {{BLANK_6}}/- by my client,
+you have miserably failed to return all of the goods/products given to you for
+safekeeping in your warehouse.
+6- That thus you are liable to return all the goods and pay the total amount of
+{{PRICE_1}}/- to my above-named client and my above-named client.
+7- That my client requested you several times through telephonic message and
+by sending personal messages to your office for release and return all the
+goods.
+I, therefore, through this Notice finally call upon you to pay to my client {{DATE_4}}/-. along with future interest @ __ % p.a. from the date of notice till
+actual realization of the said amount, together with notice fee of {{PRICE_2}}/- to
+my client either in cash or by demand draft or Cheque whichever mode suits
+you better, within clear 30 days from the date of receipt of this notice, failing
+which my client has given me clear instructions to file civil as well as criminal
+lawsuit for breach of trust and specific performance and other Miscellaneous
+proceedings against you in the competent court of law and in that event you
+shall be fully responsible for the same.
+A copy of this Notice has been preserved in my office for record and future
+course of action.
+
+({{ADVOCATE_1}})
+ADVOCATE

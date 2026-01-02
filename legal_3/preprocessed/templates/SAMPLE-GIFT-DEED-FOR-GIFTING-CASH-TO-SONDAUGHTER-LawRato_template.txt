@@ -1,0 +1,33 @@
+GIFT DEED
+This deed of gift made this {{DATE_1}} Day of {{DATE_2}}(month) {{DATE_3}} (year) between;
+Mr. {{DATE_4}}, Age {{DATE_5}}years,
+Resident of {{DATE_6}}
+(Hereinafter called the "Donor") of the One part
+And,
+Mr/Miss {{NAME_1}}, Age {{NAME_2}} years,
+Resident of {{NAME_3}}
+(Hereinafter called the "Donee") of the other part.
+Witnesseth as follows:
+1. In consideration of natural love and affection being son/daughter of Donor, the donor
+hereby assigns unto the donee sum of {{PRICE_1}} (amount) and to have and to hold
+the same unto the donee absolutely.
+2. The possession of the {{PRICE_2}}(amount) vide cheque No. {{PRICE_3}}Drawn on
+{{PRICE_4}} , {{PRICE_5}} Branch dated _/_/__ hereinabove donated unto
+the donee and has been physically handed over to the donee as absolute owner before
+execution of this Gift Deed.
+3. The said gift of the {{PRICE_6}}(amount) has been accepted by Mr/Miss
+{{PRICE_7}}.
+4. The donor from this date reserves no right or interest on the said sum hereby gifted which
+shall from this day be the sole and exclusive property of the donee.
+5. The property hereby gifted is the donor's self-acquired property accumulated out of income
+earned and has full right and authority to dispose off it any manner he may think fit.
+In witness whereof, the parties hereto have put their respective signatures on this deed of gift in
+presence of witnesses.
+
+SIGNATURE, NAME AND Donor
+ADDRESS OF THE WITNESS {{ADDRESS_1}}
+{{ADDRESS_2}} ({{ADDRESS_3}})
+{{BLANK_1}}
+{{BLANK_2}}
+{{BLANK_3}} {{BLANK_4}}
+{{BLANK_5}} ({{BLANK_6}})

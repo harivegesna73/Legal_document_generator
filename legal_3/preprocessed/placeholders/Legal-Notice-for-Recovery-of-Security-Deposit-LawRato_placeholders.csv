@@ -1,0 +1,62 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+33,37,____,"Legal Notice
+Ref. No……………. Dated",", __________
+REGD.A.D.
+LEGAL NOTICE
+To,
+_____________
+Dear Sir,
+Pursuant to the",DATE,0.95,{{DATE_1}}
+39,49,__________,"Legal Notice
+Ref. No……………. Dated ____,","REGD.A.D.
+LEGAL NOTICE
+To,
+_____________
+Dear Sir,
+Pursuant to the instructions",DATE,0.95,{{DATE_2}}
+77,90,_____________,"Legal Notice
+Ref. No……………. Dated ____, __________
+REGD.A.D.
+LEGAL NOTICE
+To,","Dear Sir,
+Pursuant to the instructions from and on behalf of my client ________",DATE,0.95,{{DATE_3}}
+162,181,___________________,"________
+Dear Sir,
+Pursuant to the instructions from and on behalf of my client",", through its
+_____________, I do hereby serve you with the following Legal Noti",BLANK,0.4,{{BLANK_1}}
+195,208,_____________,"e instructions from and on behalf of my client ___________________, through its",", I do hereby serve you with the following Legal Notice: -
+1- That my client is",BLANK,0.4,{{BLANK_2}}
+290,301,___________,"I do hereby serve you with the following Legal Notice: -
+1- That my client is a","firm/individual under the name and style of M/s
+______________________.
+2- That",BLANK,0.4,{{BLANK_3}}
+350,372,______________________,That my client is a ___________ firm/individual under the name and style of M/s,".
+2- That my client is engaged in the business of __________ of the ___ etc.
+3-",BLANK,0.4,{{BLANK_4}}
+422,432,__________,"of M/s
+______________________.
+2- That my client is engaged in the business of","of the ___ etc.
+3- That against your valid and confirmed order my client did yo",BLANK,0.4,{{BLANK_5}}
+440,443,___,"____________.
+2- That my client is engaged in the business of __________ of the","etc.
+3- That against your valid and confirmed order my client did your job work",BLANK,0.4,{{BLANK_6}}
+900,913,Rs. _________,That inspite of acknowledging the liability of payment of principal balance of,"/- you
+have been miserably failed to make payment of the said amount due to my c",PRICE,0.95,{{PRICE_1}}
+1108,1122,Rs. __________,"lafide intent, hence you are liable to pay the said principal balance amount of","/-
+
+alongwith interest @ __% p.a. from the date of due till actual realization o",PRICE,0.95,{{PRICE_2}}
+1296,1310,Rs. __________,"as is generally
+and customarily prevailing in the trade usages, which comes to","/-
+6- That thus you are liable to pay the total amount of Rs. ________/- to my a",PRICE,0.95,{{PRICE_3}}
+1368,1380,Rs. ________,"omes to Rs. __________/-
+6- That thus you are liable to pay the total amount of","/- to my above named client and my
+above named client is entitled to recover the",PRICE,0.95,{{PRICE_4}}
+1888,1902,Rs. __________,"nt.
+I, therefore, through this Notice finally call upon you to pay to my client","/-. along with
+future interest @ __ % p.a. from the date of notice till actual r",DATE,0.95,{{DATE_4}}
+2041,2049,Rs. ____,"notice till actual realization of the said amount, together
+with notice fee of","/- to my client either in cash or by demand draft or Cheque which ever mode
+suit",PRICE,0.95,{{PRICE_5}}
+2552,2564,____________,"Notice has been preserved in my office for record and future course of action.
+(",")
+ADVOCATE",ADVOCATE,0.95,{{ADVOCATE_1}}

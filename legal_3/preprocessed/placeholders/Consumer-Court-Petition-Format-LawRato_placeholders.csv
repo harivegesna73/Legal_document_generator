@@ -1,0 +1,84 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+87,99,____________,"OF CONSUMER COMPLAINT
+BEFORE THE HON'BLE CONSUMER DISPUTES REDRESSAL COMMISSION","[Compliant under Section - 47, Consumer Protection Act 2019]
+OR
+BEFORE THE HON'",BLANK,0.4,{{BLANK_1}}
+231,245,______________,"Act 2019]
+OR
+BEFORE THE HON'BLE DISTRICT CONSUMER DISPUTES REDRESSAL
+COMMISSION","STATE.
+[Compliant under Section - 35, Consumer Protection Act 2019]
+1. Details",BLANK,0.4,{{BLANK_2}}
+358,366,________,"- 35, Consumer Protection Act 2019]
+1. Details of the Complainant
+A. Full name:","B. Full Address:_______ Village/District/Taluka/City
+C. Mobile No:
+D. E-Mail:__",ADDRESS,0.95,{{ADDRESS_1}}
+383,390,_______,"Act 2019]
+1. Details of the Complainant
+A. Full name: ________
+B. Full Address:","Village/District/Taluka/City
+C. Mobile No:
+D. E-Mail:_____________
+If there is",ADDRESS,0.95,{{ADDRESS_2}}
+444,457,_____________,"__
+B. Full Address:_______ Village/District/Taluka/City
+C. Mobile No:
+D. E-Mail:","If there is more than one complainant, then provide information of all
+complain",ADDRESS,0.95,{{ADDRESS_3}}
+615,631,________________,"inants for Sr. No. (A to D) above.
+V/s.
+2. Details of the Opponent
+A) Full Name:","B)Full Address (With PIN Code No.)__ Village/District/Taluka/City
+C) Phone /Mob",ADDRESS,0.95,{{ADDRESS_4}}
+718,725,_______,"Address (With PIN Code No.)__ Village/District/Taluka/City
+C) Phone /Mobile No.","D) E-Mail Address: ____________
+If there is more than one opponent, then provid",ADDRESS,0.95,{{ADDRESS_5}}
+745,757,____________,")__ Village/District/Taluka/City
+C) Phone /Mobile No._______
+D) E-Mail Address:","If there is more than one opponent, then provide information of all
+opponents f",ADDRESS,0.95,{{ADDRESS_6}}
+3036,3044,________,", 2019.
+OR
+As appeal is time barred, the Delay Condone application for delay of","days is attached with this application. (Strike out whichever is
+not applicable",BLANK,0.4,{{BLANK_3}}
+3820,3832,Rs. ________,"t for)
+(9)Details of fees paid at the time of filing the complaint Claim amount","Fees Rs.__________ Demand Draft No. ________ Date
+_________ RTGS/NEFT _________",PRICE,0.95,{{PRICE_1}}
+3838,3851,Rs.__________,"of fees paid at the time of filing the complaint Claim amount
+Rs. ________ Fees","Demand Draft No. ________ Date
+_________ RTGS/NEFT __________
+(10) If the compl",PRICE,0.95,{{PRICE_2}}
+3869,3877,________,"ing the complaint Claim amount
+Rs. ________ Fees Rs.__________ Demand Draft No.","Date
+_________ RTGS/NEFT __________
+(10) If the complaint is to be lodged throu",PRICE,0.95,{{PRICE_3}}
+3883,3892,_________,"int Claim amount
+Rs. ________ Fees Rs.__________ Demand Draft No. ________ Date","RTGS/NEFT __________
+(10) If the complaint is to be lodged through an authorize",PRICE,0.95,{{PRICE_4}}
+3903,3913,__________,"________ Fees Rs.__________ Demand Draft No. ________ Date
+_________ RTGS/NEFT","(10) If the complaint is to be lodged through an authorized
+Representative/ Adv",PRICE,0.95,{{PRICE_5}}
+4092,4098,______,"Consumer Association
+registered under law then provide following details. Name:","Full
+Address (with PIN code Number): _______ Mobile No.: __________ E-Mail:
+___",ADDRESS,0.95,{{ADDRESS_7}}
+4136,4143,_______,"en provide following details. Name: ______ Full
+Address (with PIN code Number):","Mobile No.: __________ E-Mail:
+_______
+(11) I _____________________, hereby dec",ADDRESS,0.95,{{ADDRESS_8}}
+4156,4166,__________,"details. Name: ______ Full
+Address (with PIN code Number): _______ Mobile No.:","E-Mail:
+_______
+(11) I _____________________, hereby declare that the, above me",ADDRESS,0.95,{{ADDRESS_9}}
+4175,4182,_______,"___ Full
+Address (with PIN code Number): _______ Mobile No.: __________ E-Mail:","(11) I _____________________, hereby declare that the, above mentioned
+informat",ADDRESS,0.95,{{ADDRESS_10}}
+4190,4211,_____________________,"s (with PIN code Number): _______ Mobile No.: __________ E-Mail:
+_______
+(11) I",", hereby declare that the, above mentioned
+information is true and correct to th",BLANK,0.4,{{BLANK_4}}
+4333,4340,_______,"information is true and correct to the best of my knowledge and belief.
+Place:","Sign of Complainant Encl.
+1. Proof of amount deposited.
+2. List of documentary",PRICE,0.95,{{PRICE_6}}

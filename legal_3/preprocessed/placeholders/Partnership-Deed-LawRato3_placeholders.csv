@@ -1,0 +1,129 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+506,510,....,"st Corporate
+
+DRAFT OF PARTNERSHIP AGREEMENT
+This Deed of Partnership is made at","on this .... day of .... by and
+between: Shri .... aged about .... years, son o",DATE,0.95,{{DATE_1}}
+519,523,....,"DRAFT OF PARTNERSHIP AGREEMENT
+This Deed of Partnership is made at.... on this","day of .... by and
+between: Shri .... aged about .... years, son of Shri ....
+r",DATE,0.95,{{DATE_2}}
+531,535,....,"RTNERSHIP AGREEMENT
+This Deed of Partnership is made at.... on this .... day of","by and
+between: Shri .... aged about .... years, son of Shri ....
+resident of …",DATE,0.95,{{DATE_3}}
+557,561,....,"eed of Partnership is made at.... on this .... day of .... by and
+between: Shri","aged about .... years, son of Shri ....
+resident of ………………………………………… (Hereinaft",DATE,0.95,{{DATE_4}}
+573,577,....,"ip is made at.... on this .... day of .... by and
+between: Shri .... aged about","years, son of Shri ....
+resident of ………………………………………… (Hereinafter to be called",DATE,0.95,{{DATE_5}}
+597,601,....,"s .... day of .... by and
+between: Shri .... aged about .... years, son of Shri","resident of ………………………………………… (Hereinafter to be called the First Party);
+Shri .",DATE,0.95,{{DATE_6}}
+680,684,....,".
+resident of ………………………………………… (Hereinafter to be called the First Party);
+Shri","aged about .... years, son of Shri .... resident of
+………………………………………(Hereinafter",NAME,0.95,{{NAME_1}}
+696,700,....,"…………………………………… (Hereinafter to be called the First Party);
+Shri .... aged about","years, son of Shri .... resident of
+………………………………………(Hereinafter to be called th",NAME,0.95,{{NAME_2}}
+720,724,....,"ter to be called the First Party);
+Shri .... aged about .... years, son of Shri","resident of
+………………………………………(Hereinafter to be called the Second Party); Shri ..",NAME,0.95,{{NAME_3}}
+802,806,....,".. resident of
+………………………………………(Hereinafter to be called the Second Party); Shri","aged about .... years, son of Shri .... resident of (Hereinafter to be called
+t",NAME,0.95,{{NAME_4}}
+818,822,....,"……………………………………(Hereinafter to be called the Second Party); Shri ....
+aged about","years, son of Shri .... resident of (Hereinafter to be called
+the Third Party);",NAME,0.95,{{NAME_5}}
+842,846,....,"er to be called the Second Party); Shri ....
+aged about .... years, son of Shri","resident of (Hereinafter to be called
+the Third Party); Shri .... aged about ..",NAME,0.95,{{NAME_6}}
+908,912,....,", son of Shri .... resident of (Hereinafter to be called
+the Third Party); Shri","aged about .... years, son of Shri ....
+resident of (Hereinafter to be called t",NAME,0.95,{{NAME_7}}
+924,928,....,".. resident of (Hereinafter to be called
+the Third Party); Shri .... aged about","years, son of Shri ....
+resident of (Hereinafter to be called the Fourth Party)",NAME,0.95,{{NAME_8}}
+948,952,....,"ter to be called
+the Third Party); Shri .... aged about .... years, son of Shri","resident of (Hereinafter to be called the Fourth Party);
+WHEREAS the parties to",NAME,0.95,{{NAME_9}}
+1081,1085,....,"Party);
+WHEREAS the parties to this deed have been carrying on the business of",under the name and style of M/s. .... with its principal place of business at .,PARTY,0.95,{{PARTY_1}}
+1119,1123,....,"eed have been carrying on the business of ....
+under the name and style of M/s.","with its principal place of business at .... on
+the terms and conditions incorp",BLANK,0.4,{{BLANK_1}}
+1164,1168,....,".
+under the name and style of M/s. .... with its principal place of business at","on
+the terms and conditions incorporated in the Partnership Deed executed on...",BLANK,0.4,{{BLANK_2}}
+1245,1249,....,"... on
+the terms and conditions incorporated in the Partnership Deed executed on","AND WHEREAS vital amendments have been made by the Finance Act, 1992 in the pro",BLANK,0.4,{{BLANK_3}}
+1941,1945,....,"n which they have
+been carrying on the above said business in partnership since","and propose to continue
+in future be reduced to writing to avoid future difficu",BLANK,0.4,{{BLANK_4}}
+2307,2311,....,"s has been and shall continue to be carried on under the name
+and style of M/s.",2. That the partnership business has been and shall continue to be that of ....,BLANK,0.4,{{BLANK_5}}
+2387,2391,....,"....
+2. That the partnership business has been and shall continue to be that of","with its
+principal place of business at .... The parties by mutual consent may",BLANK,0.4,{{BLANK_6}}
+2432,2436,....,"n and shall continue to be that of .... with its
+principal place of business at","The parties by mutual consent may carry on business
+at such other place or plac",BLANK,0.4,{{BLANK_7}}
+3760,3764,....,"to by and between the partners and such persons from time to time.
+5. That Shri","Shri .... and Shri .... the parties of
+the .... parts have agreed to keep thems",NAME,0.95,{{NAME_10}}
+3770,3774,....,"between the partners and such persons from time to time.
+5. That Shri .... Shri","and Shri .... the parties of
+the .... parts have agreed to keep themselves acti",NAME,0.95,{{NAME_11}}
+3784,3788,....,"rtners and such persons from time to time.
+5. That Shri .... Shri .... and Shri","the parties of
+the .... parts have agreed to keep themselves actively engaged i",NAME,0.95,{{NAME_12}}
+3808,3812,....,"from time to time.
+5. That Shri .... Shri .... and Shri .... the parties of
+the","parts have agreed to keep themselves actively engaged in conducting the
+affairs",NAME,0.95,{{NAME_13}}
+4634,4638,....,"tributed between the said working
+partners in the following proportion:
+A. Shri",".... per cent of such amount
+B. Shri .... .... per cent of such amount
+C. Shri",PRICE,0.95,{{PRICE_1}}
+4639,4643,....,"ted between the said working
+partners in the following proportion:
+A. Shri ....","per cent of such amount
+B. Shri .... .... per cent of such amount
+C. Shri ....",PRICE,0.95,{{PRICE_2}}
+4676,4680,....,"in the following proportion:
+A. Shri .... .... per cent of such amount
+B. Shri",".... per cent of such amount
+C. Shri .... .... per cent of such amount
+The part",PRICE,0.95,{{PRICE_3}}
+4681,4685,....,"he following proportion:
+A. Shri .... .... per cent of such amount
+B. Shri ....","per cent of such amount
+C. Shri .... .... per cent of such amount
+The partners",PRICE,0.95,{{PRICE_4}}
+4718,4722,....,".... per cent of such amount
+B. Shri .... .... per cent of such amount
+C. Shri",".... per cent of such amount
+The partners shall be entitled to increase or redu",PRICE,0.95,{{PRICE_5}}
+4723,4727,....,"per cent of such amount
+B. Shri .... .... per cent of such amount
+C. Shri ....","per cent of such amount
+The partners shall be entitled to increase or reduce th",PRICE,0.95,{{PRICE_6}}
+7869,7873,....,"deed are partners in their individual capacity/representing HUF
+styled as M/s.","The parties do not represent any other person.
+16. All bonds, bills, notes, bil",BLANK,0.4,{{BLANK_8}}
+8581,8585,....,"arges, expenses, claims and demands in respect thereof.
+17. That the parties of","part are not working partners but are only financing,
+dormant and sleeping part",BLANK,0.4,{{BLANK_9}}
+8686,8690,....,"partners but are only financing,
+dormant and sleeping partners. The parties of","part need not be in charge of,
+responsible to the firm for the conduct of the b",BLANK,0.4,{{BLANK_10}}
+8901,8905,....,"ay-to-day working and business of the partnership firm.
+That the parties of the","part shall not be liable to any criminal action for the business
+or working of",DATE,0.95,{{DATE_7}}
+10072,10076,....,"l form part of this deed of
+partnership.
+19. That all disputes and questions in","connection with the partnership or this deed
+arising between the partners or be",BLANK,0.4,{{BLANK_11}}

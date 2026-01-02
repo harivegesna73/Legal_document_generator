@@ -1,0 +1,47 @@
+Sample Cheque Bounce Notice Format
+To, Date: __/__/2019
+Name of the party/parties
+Address
+Contact info
+Sub: Legal notice under section 138 of Negotiable Instrument Act for dishonour of cheque.
+Dear Sir/Madam,
+Under instructions and authority from my client M/s. {{BLANK_1}} we serve upon you the following legal
+notice.
+1. That my client is a Private Limited Company engaged in trading of computers, laptops,
+computer parts and accessories the name of {{DATE_1}} having office at {{DATE_2}}.
+2. That in the year {{DATE_3}} you have approached my client through E-mail communication of your
+employee {{BLANK_2}} to purchase {{DATE_4}} for your office. Subsequently you have issued
+purchase order dated {{PRICE_1}} amounting to rupees {{PRICE_2}} for {{PRICE_3}}.
+3. That you have promised our client to pay the cost of the product in the form of Current Dated
+Cheque as mentioned in the purchase order.
+4. That our client had relied on your promise and as instructed by you delivered the {{DATE_5}} at
+your office at {{DATE_6}} vide Invoice No. {{PRICE_4}} dated {{PRICE_5}}.
+5. That you have issued Cheque No. {{PRICE_6}}dated {{PRICE_7}} for {{DATE_7}}/- (Rupees
+{{PRICE_8}}only) drawn {{PRICE_9}} towards payment against the Invoice.
+6. That the aforesaid cheques No. {{PRICE_10}}dated {{PRICE_11}}for {{BLANK_3}}/- was presented by our
+client M/s. {{PRICE_12}} on {{PRICE_13}} to your bankers i.e. {{BLANK_4}}.
+7. Our clients shock and surprise the said cheque had been dishonoured by your bankers with the
+reason "Fund Insufficient" which was intimated to our client by their {{DATE_8}} through their
+cheque return memo dated {{DATE_9}}.
+8. That there after inspite of many telephonic reminders by my client, you failed to make the
+payment due to my client.
+9. That it is now clear that you had dishonest intention at the time of purchasing {{BLANK_5}} from my
+client and deceived my client to the tune of {{BLANK_6}}.
+10.My client states that you have issued the above said cheques only with an intention to cheat our
+client which amounts to an offence punishable under section 138 of Negotiable Instruments
+Act.
+11.Under the circumstances, we call upon you to pay of {{DATE_10}} /- within a period of
+15 (fifteen) days from the date of receipt of this notice, failing which our client will be
+constrained to take legal action against you in a court of law for an offence punishable under
+section 138 of Negotiable Instruments Act for which you will be liable for all costs and
+consequences.
+
+12.This is without prejudice to all other legal rights and remedies available to our client for the
+above-stated purpose.
+13.You are liable to pay a sum of {{BLANK_7}}/- as necessary cost and expenses of sending the
+present legal notice to you.
+14.Copy of this legal notice is also kept at my office for further ready reference it required in
+future.
+Yours faithfully,
+Signature
+(Advocate)

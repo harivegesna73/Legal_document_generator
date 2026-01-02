@@ -1,0 +1,48 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+414,428,______________,"from LawRato.com - Consult the best Wills and Trust lawyer at
+
+DRAFT OF WILL
+I,",", son of Shri _______________, aged __ years, resident of
+______________________",NAME,0.95,{{NAME_1}}
+442,457,_______________,"he best Wills and Trust lawyer at
+
+DRAFT OF WILL
+I, ______________, son of Shri",", aged __ years, resident of
+_____________________________, do hereby revoke all",NAME,0.95,{{NAME_2}}
+486,515,_____________________________,"WILL
+I, ______________, son of Shri _______________, aged __ years, resident of",", do hereby revoke all my former Wills, Codicils and
+Testamentary dispositions m",NAME,0.95,{{NAME_3}}
+868,884,________________,"be influenced, cajoled or coerced in any manner whatsoever.
+I hereby appoint my",", as the sole Executor of this WILL.
+The name of my wife is _________________. W",BLANK,0.4,{{BLANK_1}}
+944,961,_________________,"my ________________, as the sole Executor of this WILL.
+The name of my wife is",". We have two children namely, (1)
+__________________ (2) ________________, I ow",BLANK,0.4,{{BLANK_2}}
+996,1014,__________________,"ILL.
+The name of my wife is _________________. We have two children namely, (1)","(2) ________________, I own following immovable and movable assets.
+1. One Flat",BLANK,0.4,{{BLANK_3}}
+1019,1035,________________,"e is _________________. We have two children namely, (1)
+__________________ (2)",", I own following immovable and movable assets.
+1. One Flat No.___ in __________",BLANK,0.4,{{BLANK_4}}
+1098,1101,___,"________________, I own following immovable and movable assets.
+1. One Flat No.","in _______________________.
+2. Jewellery, ornaments, cash, National Saving Cert",BLANK,0.4,{{BLANK_5}}
+1105,1128,_______________________,"__________, I own following immovable and movable assets.
+1. One Flat No.___ in",".
+2. Jewellery, ornaments, cash, National Saving Certificate, Public Provident F",BLANK,0.4,{{BLANK_6}}
+1766,1787,_____________________,"roperties, whether movable or immovable, whatsoever
+and wheresoever to my wife,",", absolutely forever.
+IN WITNESS WHEREOF I have hereunto set my hands on this __",DATE,0.95,{{DATE_1}}
+1865,1869,____,"__, absolutely forever.
+IN WITNESS WHEREOF I have hereunto set my hands on this","day of ____, 2000 at
+____________.
+TESTATRIX
+SIGNED by the above named Testatri",DATE,0.95,{{DATE_2}}
+1877,1881,____,"ly forever.
+IN WITNESS WHEREOF I have hereunto set my hands on this ____ day of",", 2000 at
+____________.
+TESTATRIX
+SIGNED by the above named Testatrix as his las",DATE,0.95,{{DATE_3}}
+1891,1903,____________,"WITNESS WHEREOF I have hereunto set my hands on this ____ day of ____, 2000 at",".
+TESTATRIX
+SIGNED by the above named Testatrix as his last WILL and Testament i",DATE,0.95,{{DATE_4}}

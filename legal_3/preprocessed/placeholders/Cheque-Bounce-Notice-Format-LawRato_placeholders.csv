@@ -1,0 +1,96 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+262,268,______,"of cheque.
+Dear Sir/Madam,
+Under instructions and authority from my client M/s.","we serve upon you the following legal
+notice.
+1. That my client is a Private Li",BLANK,0.4,{{BLANK_1}}
+447,455,________,"ed in trading of computers, laptops,
+computer parts and accessories the name of","having office at _________.
+2. That in the year ______ you have approached my c",DATE,0.95,{{DATE_1}}
+473,482,_________,", laptops,
+computer parts and accessories the name of ________ having office at",".
+2. That in the year ______ you have approached my client through E-mail commun",DATE,0.95,{{DATE_2}}
+504,510,______,"ccessories the name of ________ having office at _________.
+2. That in the year","you have approached my client through E-mail communication of your
+employee ___",DATE,0.95,{{DATE_3}}
+587,595,________,"___ you have approached my client through E-mail communication of your
+employee","to purchase _______ for your office. Subsequently you have issued
+purchase orde",BLANK,0.4,{{BLANK_2}}
+608,615,_______,"ed my client through E-mail communication of your
+employee ________ to purchase","for your office. Subsequently you have issued
+purchase order dated _______ amou",DATE,0.95,{{DATE_4}}
+683,690,_______,"hase _______ for your office. Subsequently you have issued
+purchase order dated","amounting to rupees ______ for _______.
+3. That you have promised our client to",PRICE,0.95,{{PRICE_1}}
+711,717,______,". Subsequently you have issued
+purchase order dated _______ amounting to rupees","for _______.
+3. That you have promised our client to pay the cost of the produc",PRICE,0.95,{{PRICE_2}}
+722,729,_______,"tly you have issued
+purchase order dated _______ amounting to rupees ______ for",".
+3. That you have promised our client to pay the cost of the product in the for",PRICE,0.95,{{PRICE_3}}
+956,964,________,at our client had relied on your promise and as instructed by you delivered the,"at
+your office at ______ vide Invoice No. _______ dated _______.
+5. That you ha",DATE,0.95,{{DATE_5}}
+983,989,______,"your promise and as instructed by you delivered the ________ at
+your office at","vide Invoice No. _______ dated _______.
+5. That you have issued Cheque No. ____",DATE,0.95,{{DATE_6}}
+1007,1014,_______,"tructed by you delivered the ________ at
+your office at ______ vide Invoice No.","dated _______.
+5. That you have issued Cheque No. ____dated ________ for Rs. __",PRICE,0.95,{{PRICE_4}}
+1021,1028,_______,"delivered the ________ at
+your office at ______ vide Invoice No. _______ dated",".
+5. That you have issued Cheque No. ____dated ________ for Rs. ______/- (Rupees",PRICE,0.95,{{PRICE_5}}
+1065,1069,____,"____ vide Invoice No. _______ dated _______.
+5. That you have issued Cheque No.","dated ________ for Rs. ______/- (Rupees
+____________only) drawn ________________",PRICE,0.95,{{PRICE_6}}
+1075,1083,________,"Invoice No. _______ dated _______.
+5. That you have issued Cheque No. ____dated","for Rs. ______/- (Rupees
+____________only) drawn ____________________ towards p",PRICE,0.95,{{PRICE_7}}
+1088,1098,Rs. ______,"______ dated _______.
+5. That you have issued Cheque No. ____dated ________ for","/- (Rupees
+____________only) drawn ____________________ towards payment against",DATE,0.95,{{DATE_7}}
+1109,1121,____________,5. That you have issued Cheque No. ____dated ________ for Rs. ______/- (Rupees,"only) drawn ____________________ towards payment against the Invoice.
+6. That th",PRICE,0.95,{{PRICE_8}}
+1133,1153,____________________,"Cheque No. ____dated ________ for Rs. ______/- (Rupees
+____________only) drawn","towards payment against the Invoice.
+6. That the aforesaid cheques No. _____dat",PRICE,0.95,{{PRICE_9}}
+1225,1230,_____,"________ towards payment against the Invoice.
+6. That the aforesaid cheques No.","dated ________for Rs. _______/- was presented by our
+client M/s. _______ on ____",PRICE,0.95,{{PRICE_10}}
+1236,1244,________,"wards payment against the Invoice.
+6. That the aforesaid cheques No. _____dated","for Rs. _______/- was presented by our
+client M/s. _______ on ____ to your banke",PRICE,0.95,{{PRICE_11}}
+1248,1259,Rs. _______,"t against the Invoice.
+6. That the aforesaid cheques No. _____dated ________for","/- was presented by our
+client M/s. _______ on ____ to your bankers i.e. _______",BLANK,0.4,{{BLANK_3}}
+1295,1302,_______,"eques No. _____dated ________for Rs. _______/- was presented by our
+client M/s.","on ____ to your bankers i.e. ______________.
+7. Our clients shock and surprise",PRICE,0.95,{{PRICE_12}}
+1306,1310,____,"____dated ________for Rs. _______/- was presented by our
+client M/s. _______ on","to your bankers i.e. ______________.
+7. Our clients shock and surprise the said",PRICE,0.95,{{PRICE_13}}
+1332,1346,______________,"_______/- was presented by our
+client M/s. _______ on ____ to your bankers i.e.",".
+7. Our clients shock and surprise the said cheque had been dishonoured by your",BLANK,0.4,{{BLANK_4}}
+1514,1521,_______,"with the
+reason ""Fund Insufficient"" which was intimated to our client by their","through their
+cheque return memo dated _________.
+8. That there after inspite o",DATE,0.95,{{DATE_8}}
+1561,1570,_________,"intimated to our client by their _______ through their
+cheque return memo dated",".
+8. That there after inspite of many telephonic reminders by my client, you fai",DATE,0.95,{{DATE_9}}
+1775,1781,______,That it is now clear that you had dishonest intention at the time of purchasing,"from my
+client and deceived my client to the tune of _________.
+10.My client st",BLANK,0.4,{{BLANK_5}}
+1835,1844,_________,"time of purchasing ______ from my
+client and deceived my client to the tune of",".
+10.My client states that you have issued the above said cheques only with an i",BLANK,0.4,{{BLANK_6}}
+2096,2112,Rs. ____________,"otiable Instruments
+Act.
+11.Under the circumstances, we call upon you to pay of","/- within a period of
+15 (fifteen) days from the date of receipt of this notice",DATE,0.95,{{DATE_10}}
+2582,2593,Rs. _______,"e to our client for the
+above-stated purpose.
+13.You are liable to pay a sum of","/- as necessary cost and expenses of sending the
+present legal notice to you.
+14",BLANK,0.4,{{BLANK_7}}

@@ -1,0 +1,45 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+401,406,_____,"Consult the best Wills
+
+Draft of Public Charitable Trust
+THIS INDENTURE made at","this ------- day of ----------- 1990 BETWEEN
+____________________ called ""the S",DATE,0.95,{{DATE_1}}
+452,472,____________________,"Trust
+THIS INDENTURE made at _____ this ------- day of ----------- 1990 BETWEEN","called ""the Settlor"" (which expression shall unless it be repugnant to the
+cont",DATE,0.95,{{DATE_2}}
+659,679,____________________,"eemed to include his heirs, executors or administrator) of the One
+Part AND (1)","AND (2) _______________________ hereinafter called ""the
+Trustees"" (which expres",BLANK,0.4,{{BLANK_1}}
+688,711,_______________________,"xecutors or administrator) of the One
+Part AND (1) ____________________ AND (2)","hereinafter called ""the
+Trustees"" (which expression shall unless repugnant to t",BLANK,0.4,{{BLANK_2}}
+1134,1143,"Rs.
+_____",AS the 'Settlor' is desirous of settling for Public Charitable purpose a sum of,"(Rupees _________________only);
+AND WHEREAS the Trustees have agreed to act as t",BLANK,0.4,{{BLANK_3}}
+1151,1168,_________________,"is desirous of settling for Public Charitable purpose a sum of Rs.
+_____(Rupees","only);
+AND WHEREAS the Trustees have agreed to act as the Managing Trustees for",PRICE,0.95,{{PRICE_1}}
+11999,12003,....,"ear first hereinabove written.
+SIGNED AND DELIVERED by the within-
+named Settlor","in the presence of
+SIGNED AND DELIVERED by the within-
+named Trustees (1)....
+.",SIGNATURE,0.95,{{SIGNATURE_1}}
+12077,12081,....,"or....
+in the presence of
+SIGNED AND DELIVERED by the within-
+named Trustees (1)",".... and (2)....
+.... in the presence of",SIGNATURE,0.95,{{SIGNATURE_2}}
+12082,12086,....,".
+in the presence of
+SIGNED AND DELIVERED by the within-
+named Trustees (1)....","and (2)....
+.... in the presence of",SIGNATURE,0.95,{{SIGNATURE_3}}
+12094,12098,....,"sence of
+SIGNED AND DELIVERED by the within-
+named Trustees (1)....
+.... and (2)",.... in the presence of,SIGNATURE,0.95,{{SIGNATURE_4}}
+12099,12103,....,"of
+SIGNED AND DELIVERED by the within-
+named Trustees (1)....
+.... and (2)....",in the presence of,SIGNATURE,0.95,{{SIGNATURE_5}}

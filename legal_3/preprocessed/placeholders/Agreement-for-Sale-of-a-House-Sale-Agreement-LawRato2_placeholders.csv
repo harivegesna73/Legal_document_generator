@@ -1,0 +1,69 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+410,414,....,"sult the
+
+Draft of Agreement for Sale of a House
+This Agreement of sale made at","on this.... day of .... 20___, between A
+son of .... resident of .... hereinaft",DATE,0.95,{{DATE_1}}
+422,426,....,"aft of Agreement for Sale of a House
+This Agreement of sale made at .... on this","day of .... 20___, between A
+son of .... resident of .... hereinafter called th",DATE,0.95,{{DATE_2}}
+434,438,....,"ment for Sale of a House
+This Agreement of sale made at .... on this.... day of","20___, between A
+son of .... resident of .... hereinafter called the vendor of",DATE,0.95,{{DATE_3}}
+441,444,___,"r Sale of a House
+This Agreement of sale made at .... on this.... day of .... 20",", between A
+son of .... resident of .... hereinafter called the vendor of the ON",DATE,0.95,{{DATE_4}}
+463,467,....,"Agreement of sale made at .... on this.... day of .... 20___, between A
+son of","resident of .... hereinafter called the vendor of the ONE PART and B son
+of ...",DATE,0.95,{{DATE_5}}
+480,484,....,"e made at .... on this.... day of .... 20___, between A
+son of .... resident of","hereinafter called the vendor of the ONE PART and B son
+of .... resident of ...",DATE,0.95,{{DATE_6}}
+544,548,....,"... resident of .... hereinafter called the vendor of the ONE PART and B son
+of","resident of .... hereinafter called the purchaser of the OTHER
+PART.
+WHEREAS th",ADDRESS,0.95,{{ADDRESS_1}}
+561,565,....,"... hereinafter called the vendor of the ONE PART and B son
+of .... resident of","hereinafter called the purchaser of the OTHER
+PART.
+WHEREAS the vendor is absol",ADDRESS,0.95,{{ADDRESS_2}}
+1005,1009,....,"ows
+1. The vendor will sell and the purchaser will purchase that entire house No",Road .... more particularly described in the Schedule hereunder written at a pr,ADDRESS,0.95,{{ADDRESS_3}}
+1015,1019,....,"vendor will sell and the purchaser will purchase that entire house No....
+Road","more particularly described in the Schedule hereunder written at a price
+of Rs.",PRICE,0.95,{{PRICE_1}}
+1096,1102,Rs....,"... more particularly described in the Schedule hereunder written at a price
+of","Free from all encumbrances.
+2. The purchaser has paid a sum of Rs.... as earnes",PRICE,0.95,{{PRICE_2}}
+1166,1172,Rs....,"price
+of Rs.... Free from all encumbrances.
+2. The purchaser has paid a sum of","as earnest money on .... (the
+receipt of which sum, the vendor hereby acknowled",PRICE,0.95,{{PRICE_3}}
+1193,1197,....,"all encumbrances.
+2. The purchaser has paid a sum of Rs.... as earnest money on","(the
+receipt of which sum, the vendor hereby acknowledges) and the balance amou",PRICE,0.95,{{PRICE_4}}
+1404,1408,....,"execution of conveyance deed.
+3. The sale shall be completed within a period of","months from this date and it is hereby
+agreed that time is the essence of the c",DATE,0.95,{{DATE_7}}
+1750,1754,....,"ion of title
+and the purchaser will intimate about his advocate's report within","days after
+delivery of title deeds to his advocate.
+5. If the purchaser's Advoc",PARTY,0.95,{{PARTY_1}}
+1977,1981,....,"vendor shall
+refund the earnest money, without interest to the purchaser within","days from the
+date of intimation about the advocate's report by the purchasers.",DATE,0.95,{{DATE_8}}
+2117,2121,....,"eport by the purchasers. If the vendor does not refund
+the earnest money within","days from the date of intimation about the advocate's
+report, the vendor will b",DATE,0.95,{{DATE_9}}
+2228,2232,....,"mation about the advocate's
+report, the vendor will be liable to pay interest @","p.m. up to the date of repayment
+of earnest money.
+6. The vendor declares that",DATE,0.95,{{DATE_10}}
+2824,2832,Rs. ....,"ement, he shall be liable to refund earnest money,
+received by him and a sum of","by way of liquidated damages.
+10. The vendor shall execute the conveyance deed",PARTY,0.95,{{PARTY_2}}
+3535,3539,....,"nt on the day and year first
+hereinabove written.
+Signed and delivered by Shri A","the within named vendor
+Signed and delivered by Shri B ………..
+The within named p",DATE,0.95,{{DATE_11}}

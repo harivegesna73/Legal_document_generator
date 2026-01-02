@@ -1,0 +1,81 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+20,24,____,Ref. No……………. Dated,", __________
+REGD.A.D.
+SUB.: LEGAL NOTICE
+To,
+XYZ Company Private Limited
+Throug",DATE,0.95,{{DATE_1}}
+26,36,__________,"Ref. No……………. Dated ____,","REGD.A.D.
+SUB.: LEGAL NOTICE
+To,
+XYZ Company Private Limited
+Through its Managi",DATE,0.95,{{DATE_2}}
+209,228,___________________,"r. ABC
+Sir/Madam,
+Pursuant to the instructions from and on behalf of my client,",", resident of _________________, I do hereby serve
+you with the following Legal",ADDRESS,0.95,{{ADDRESS_1}}
+242,259,_________________,"instructions from and on behalf of my client,
+___________________, resident of",", I do hereby serve
+you with the following Legal Notice: -
+That my client, _____",ADDRESS,0.95,{{ADDRESS_2}}
+334,340,______,"_____, I do hereby serve
+you with the following Legal Notice: -
+That my client,",", was appointed by your offer letter dated
+_______ and the salary of my client,",DATE,0.95,{{DATE_3}}
+383,390,_______,"egal Notice: -
+That my client, ______, was appointed by your offer letter dated","and the salary of my client, ______, was fixed at Rs.______ per
+month.
+That the",PRICE,0.95,{{PRICE_1}}
+420,426,______,", was appointed by your offer letter dated
+_______ and the salary of my client,",", was fixed at Rs.______ per
+month.
+That the offer letter dated _____, stated th",PRICE,0.95,{{PRICE_2}}
+441,450,Rs.______,"ur offer letter dated
+_______ and the salary of my client, ______, was fixed at","per
+month.
+That the offer letter dated _____, stated the joining date as ______",DATE,0.95,{{DATE_4}}
+490,495,_____,"y client, ______, was fixed at Rs.______ per
+month.
+That the offer letter dated",", stated the joining date as ______
+which my client ______ duly followed.
+That m",PRICE,0.95,{{PRICE_3}}
+524,530,______,"______ per
+month.
+That the offer letter dated _____, stated the joining date as","which my client ______ duly followed.
+That my client performed her duties dilig",DATE,0.95,{{DATE_5}}
+547,553,______,"the offer letter dated _____, stated the joining date as ______
+which my client","duly followed.
+That my client performed her duties diligently, regularly, and w",DATE,0.95,{{DATE_6}}
+909,918,_________,"iting
+cards also in the name of my client along with the Identity Card.
+That on",", when my client went to attend her duty, your
+office abruptly refused to allow",BLANK,0.4,{{BLANK_1}}
+1329,1332,___,"ation of the services of my client, you did not pay the
+salary for the month of","and __ days salary for the month of
+_________ which comes to Rs. ______/- to my",PRICE,0.95,{{PRICE_4}}
+1369,1378,_________,"did not pay the
+salary for the month of ___ and __ days salary for the month of","which comes to Rs. ______/- to my said client.
+That my client visited your offi",PRICE,0.95,{{PRICE_5}}
+1394,1404,Rs. ______,"r the month of ___ and __ days salary for the month of
+_________ which comes to","/- to my said client.
+That my client visited your office from 9 a.m. to 4 p.m. f",DATE,0.95,{{DATE_7}}
+1528,1536,Rs. ____,"your office from 9 a.m. to 4 p.m. from time to
+time and spent a huge amount of","/- on the charges of
+traveling but you refused to reimburse her. Additionally, t",PRICE,0.95,{{PRICE_6}}
+1629,1639,Rs. ______,"rges of
+traveling but you refused to reimburse her. Additionally, the amount
+of","/- that my client spent while doing fieldwork for your
+company remains unpaid. O",PRICE,0.95,{{PRICE_7}}
+1791,1800,Rs. _____,"npaid. On the __th Month, year, you clearly
+refused to pay the salary amount of","/- to my client along
+with traveling charges and the amount spent on fieldwork.",PRICE,0.95,{{PRICE_8}}
+2025,2034,Rs. _____,"d, etc.
+You also did not pay the bonus and other service benefits, which
+totals","/-.
+I, therefore, call upon you through this Notice to reinstate my client
+and m",BLANK,0.4,{{BLANK_2}}
+2133,2143,Rs. ______,"all upon you through this Notice to reinstate my client
+and make the payment of","/- to my client along with
+interest up to date, under intimation to me, within t",DATE,0.95,{{DATE_8}}
+2714,2726,____________,"also advised to keep a copy safe as
+you would be asked to produce it in court.",ADVOCATE,ADVOCATE,0.95,{{ADVOCATE_1}}

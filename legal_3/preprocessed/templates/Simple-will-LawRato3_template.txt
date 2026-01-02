@@ -1,0 +1,35 @@
+WILL
+A simple will provides for the outright distribution of all assets in an uncomplicated estate and includes
+no itemized gifts to specific individuals. A simple will generally leaves everything to a spouse or grown
+children.
+It lays down the last wish of decease and distribution of his assets.
+This draft of 'Will' was downloaded from LawRato.com - Consult the best Wills and Trust lawyer at
+
+DRAFT OF WILL
+I, {{NAME_1}}, son of Shri {{NAME_2}}, aged __ years, resident of
+{{NAME_3}}, do hereby revoke all my former Wills, Codicils and
+Testamentary dispositions made by me. I declare this to be my last Will and Testament.
+I maintain good health, and possess a sound mind. This Will is made by me of my own independent
+decision and free volition. Have not be influenced, cajoled or coerced in any manner whatsoever.
+I hereby appoint my {{BLANK_1}}, as the sole Executor of this WILL.
+The name of my wife is {{BLANK_2}}. We have two children namely, (1)
+{{BLANK_3}} (2) {{BLANK_4}}, I own following immovable and movable assets.
+1. One Flat No.{{BLANK_5}} in {{BLANK_6}}.
+2. Jewellery, ornaments, cash, National Saving Certificate, Public Provident Fund, shares in
+various companies, cash in hand and also with certain banks.
+All the assets owned by me are self-acquired properties. No one else has any right, title, interest,
+claim or demand whatsoever on these assets or properties. I have full right, absolute power and
+complete authority on these assets, or in any other property which may be substituted in their place or
+places which may be Acquired or received by me hereafter.
+I hereby give, devise and bequeath all my properties, whether movable or immovable, whatsoever
+and wheresoever to my wife, {{DATE_1}}, absolutely forever.
+IN WITNESS WHEREOF I have hereunto set my hands on this {{DATE_2}} day of {{DATE_3}}, 2000 at
+{{DATE_4}}.
+TESTATRIX
+SIGNED by the above named Testatrix as his last WILL and Testament in our presence, who appear
+to have perfectly understood & approved the contents in the presence of both of us presents, at the
+same time who in his presence and in the presence of each other have hereunto subscribed our
+names as Witnesses.
+WITNESSES:
+1.
+2.

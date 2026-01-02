@@ -1,0 +1,57 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+727,735,________,"be costumesied as per the requirement
+This Agreement is entered into as of the","day of ________________, 20____, between
+[ABC company located at ______] (Herei",DATE,0.95,{{DATE_1}}
+743,759,________________,"as per the requirement
+This Agreement is entered into as of the ________ day of",", 20____, between
+[ABC company located at ______] (Hereinafter referred as ""the",DATE,0.95,{{DATE_2}}
+763,767,____,"nt
+This Agreement is entered into as of the ________ day of ________________, 20",", between
+[ABC company located at ______] (Hereinafter referred as ""the Company""",DATE,0.95,{{DATE_3}}
+801,807,______,"f the ________ day of ________________, 20____, between
+[ABC company located at","] (Hereinafter referred as ""the Company"") and [XYZ service
+provider's name] (Her",DATE,0.95,{{DATE_4}}
+7551,7555,....,".
+10. Termination. The Company may terminate this Agreement at any time within ""","working days''
+by a written notice to the Contractor. In addition, if the Contr",BLANK,0.4,{{BLANK_1}}
+9084,9100,[______________],"s, if any, successors, and assigns.
+14. Choice of Law. The laws of the state of","shall govern the validity of this
+Agreement, the construction of its terms and",BLANK,0.4,{{BLANK_2}}
+9368,9390,[____________________],"ng out of the terms of this Agreement or its interpretation shall
+be settled in","in accordance with the rules of the American Arbitration
+Association, and the j",BLANK,0.4,{{BLANK_3}}
+11912,11932,____________________,"t facsimile signatures shall be as effective as if originals.
+[Company name]
+By:","Its:____________________ [title or position]
+[Contractor's name]
+By:___________",BLANK,0.4,{{BLANK_4}}
+11937,11957,____________________,"all be as effective as if originals.
+[Company name]
+By:____________________
+Its:","[title or position]
+[Contractor's name]
+By:____________________
+Its:___________",BLANK,0.4,{{BLANK_5}}
+12001,12021,____________________,"___________
+Its:____________________ [title or position]
+[Contractor's name]
+By:","Its:____________________ [title or position]
+
+SCHEDULE A
+DUTIES, TERM, AND COMP",BLANK,0.4,{{BLANK_6}}
+12026,12046,____________________,"___________ [title or position]
+[Contractor's name]
+By:____________________
+Its:","[title or position]
+
+SCHEDULE A
+DUTIES, TERM, AND COMPENSATION
+DUTIES: The Cont",BLANK,0.4,{{BLANK_7}}
+12191,12197,[____],UTIES: The Contractor will [describe here the work or service to be performed].,"will report
+directly to [name] and to any other party designated by [name] in c",PARTY,0.95,{{PARTY_1}}
+13395,13415,____________________,"red pursuant to this Agreement, the Company shall pay
+the Contractor the sum of","[amount], to be paid _______________ [time and
+conditions of payment.]",PRICE,0.95,{{PRICE_1}}
+13437,13452,_______________,"y shall pay
+the Contractor the sum of ____________________ [amount], to be paid","[time and
+conditions of payment.]",PRICE,0.95,{{PRICE_2}}

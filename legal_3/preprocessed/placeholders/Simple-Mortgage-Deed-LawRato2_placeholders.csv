@@ -1,0 +1,77 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+473,477,....,".com - Consult the
+
+Draft of Simple Mortgage Deed
+This Deed of Mortgage made at","this .... day of .... Between X, son
+of .... resident of .... hereinafter calle",DATE,0.95,{{DATE_1}}
+483,487,....,"sult the
+
+Draft of Simple Mortgage Deed
+This Deed of Mortgage made at .... this","day of .... Between X, son
+of .... resident of .... hereinafter called as a mor",DATE,0.95,{{DATE_2}}
+495,499,....,"aft of Simple Mortgage Deed
+This Deed of Mortgage made at .... this .... day of","Between X, son
+of .... resident of .... hereinafter called as a mortgagor of th",DATE,0.95,{{DATE_3}}
+518,522,....,"Deed
+This Deed of Mortgage made at .... this .... day of .... Between X, son
+of","resident of .... hereinafter called as a mortgagor of the ONE
+PART and Y, son o",DATE,0.95,{{DATE_4}}
+535,539,....,"Mortgage made at .... this .... day of .... Between X, son
+of .... resident of","hereinafter called as a mortgagor of the ONE
+PART and Y, son of .... resident o",DATE,0.95,{{DATE_5}}
+604,608,....,"esident of .... hereinafter called as a mortgagor of the ONE
+PART and Y, son of","resident of .... hereinafter called as a mortgagee of the
+OTHER PART.
+Whereas t",NAME,0.95,{{NAME_1}}
+621,625,....,"ereinafter called as a mortgagor of the ONE
+PART and Y, son of .... resident of","hereinafter called as a mortgagee of the
+OTHER PART.
+Whereas the mortgagor is a",NAME,0.95,{{NAME_2}}
+816,820,....,"of or otherwise well and sufficiently
+entitled to the house bearing municipal no","situated on .... Road, ....
+more particularly described in the Schedule hereund",ADDRESS,0.95,{{ADDRESS_1}}
+833,837,....,"ell and sufficiently
+entitled to the house bearing municipal no.... situated on","Road, ....
+more particularly described in the Schedule hereunder written;
+And W",ADDRESS,0.95,{{ADDRESS_2}}
+844,848,....,"ficiently
+entitled to the house bearing municipal no.... situated on .... Road,","more particularly described in the Schedule hereunder written;
+And Whereas the",ADDRESS,0.95,{{ADDRESS_3}}
+987,995,Rs. ....,"ten;
+And Whereas the mortgagor has requested the mortgagee to lend him a sum of","which the mortgagee has agreed on the mortgagor mortgaging his property.
+Now Th",BLANK,0.4,{{BLANK_1}}
+1169,1177,Rs. ....,"seth That in pursuance to the said agreement and in consideration of the sum
+of","at or before the execution of these presents paid by the mortgagee to the
+mortg",PRICE,0.95,{{PRICE_1}}
+1476,1480,....,"gee), the mortgagor hereby covenants with the
+mortgagee that he will pay on the","day of .... (hereinafter called ""the said date""),
+the said sum of Rs. .... with",PRICE,0.95,{{PRICE_2}}
+1488,1492,....,"rtgagor hereby covenants with the
+mortgagee that he will pay on the .... day of","(hereinafter called ""the said date""),
+the said sum of Rs. .... with interest @",PRICE,0.95,{{PRICE_3}}
+1547,1555,Rs. ....,"y on the .... day of .... (hereinafter called ""the said date""),
+the said sum of","with interest @ .... % per annum from the date of these presents till
+the repay",DATE,0.95,{{DATE_6}}
+1572,1576,....,"(hereinafter called ""the said date""),
+the said sum of Rs. .... with interest @","% per annum from the date of these presents till
+the repayment of the said sum",PRICE,0.95,{{PRICE_4}}
+1731,1735,....,"sum in full, every quarter the first installment of interest to be paid on
+the","day of .... 2000 and each subsequent installment on the .... day of July,
+Octob",DATE,0.95,{{DATE_7}}
+1743,1747,....,", every quarter the first installment of interest to be paid on
+the .... day of","2000 and each subsequent installment on the .... day of July,
+October, January",DATE,0.95,{{DATE_8}}
+1792,1796,....,"to be paid on
+the .... day of .... 2000 and each subsequent installment on the","day of July,
+October, January and April of each succeeding year until the said",DATE,0.95,{{DATE_9}}
+2050,2054,....,"ortgagor doth hereby transfer by way of mortgage his house bearing
+municipal no","situated on .... Road . .... and more particularly described in
+the Schedule he",ADDRESS,0.95,{{ADDRESS_4}}
+2067,2071,....,"eby transfer by way of mortgage his house bearing
+municipal no .... situated on","Road . .... and more particularly described in
+the Schedule hereunder written a",ADDRESS,0.95,{{ADDRESS_5}}
+2079,2083,....,"by way of mortgage his house bearing
+municipal no .... situated on .... Road .","and more particularly described in
+the Schedule hereunder written as a security",ADDRESS,0.95,{{ADDRESS_6}}
+2210,2214,....,e hereunder written as a security for repayment of the said sum with interest @,"per annum with the condition that the mortgagor, his heirs, executors, administ",BLANK,0.4,{{BLANK_2}}
+2420,2427,Rs ....,"the mortgagee, his heirs, executors, administrators or assigns the said sum of","together with interest thereon at the rate mentioned above, the said mortgagee,",BLANK,0.4,{{BLANK_3}}

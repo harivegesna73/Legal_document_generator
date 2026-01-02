@@ -1,0 +1,6 @@
+
+First we converted all the pdfs into text files 
+We cleaned those text files like removing watermarks ,spacing,(cleaning ) and detecting placeholders etc
+We converted those text files into chunks of 500 words each and stored them in csv later we converted these csv with proper doc ids-> here we used sentence transformer to convert sentences into vector embeddings and store in FAISS(stores numeric embeddings , performs fast neighbour search)
+Now when we query , the query is encoded by sentence transformers and sent to FAISS for semantic similarity search and it retrieves top 5 related chunks 
+these chunks are now passed to LLM

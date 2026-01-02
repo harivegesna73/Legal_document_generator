@@ -1,0 +1,45 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+25,29,____,"LEGAL NOTICE
+Date- __/__/","To,
+_________
+__________
+Subject- Breach of Contract
+Dear Sir,
+Under the instru",DATE,0.95,{{DATE_1}}
+34,43,_________,"LEGAL NOTICE
+Date- __/__/____
+To,","__________
+Subject- Breach of Contract
+Dear Sir,
+Under the instruction and on b",DATE,0.95,{{DATE_2}}
+44,54,__________,"LEGAL NOTICE
+Date- __/__/____
+To,
+_________","Subject- Breach of Contract
+Dear Sir,
+Under the instruction and on behalf of my",DATE,0.95,{{DATE_3}}
+302,306,____,"owing notice:-
+1. That my Client Ms. A entered into an agreement with you dated","(hereinafter the Agreement)
+2. That in terms of the said agreement you are requ",DATE,0.95,{{DATE_4}}
+394,409,_______________,"after the Agreement)
+2. That in terms of the said agreement you are required to",", as per clause ___ of the
+contract.
+3. That it has come in Notice to my client",BLANK,0.4,{{BLANK_1}}
+425,428,___,"terms of the said agreement you are required to _______________, as per clause","of the
+contract.
+3. That it has come in Notice to my client that you have breac",BLANK,0.4,{{BLANK_2}}
+550,573,_______________________,otice to my client that you have breached the contract in the following manner-,"___________________________
+4. That the specific clause which are violated or b",BLANK,0.4,{{BLANK_3}}
+574,601,___________________________,"you have breached the contract in the following manner-
+_______________________","4. That the specific clause which are violated or breached significantly are
+""_",BLANK,0.4,{{BLANK_4}}
+680,720,________________________________________,"_
+4. That the specific clause which are violated or breached significantly are
+""","""
+5. That you are further requested to refer the attached documents proving the",BLANK,0.4,{{BLANK_5}}
+997,1028,_______________________________,"and take the following
+steps on your part to make good the breach done by you-","_______________________________
+Within 15 days of the time period, you are requ",BLANK,0.4,{{BLANK_6}}
+1029,1060,_______________________________,"your part to make good the breach done by you-
+
+_______________________________","Within 15 days of the time period, you are required to take the above specific",BLANK,0.4,{{BLANK_7}}

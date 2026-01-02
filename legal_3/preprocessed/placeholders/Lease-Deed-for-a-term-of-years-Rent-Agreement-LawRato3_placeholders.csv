@@ -1,0 +1,66 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+662,666,....,"Deed of Lease (for a Term of Years) Rent Agreement
+This Deed of Lease is made at","this.... day of .... between A of .... hereinafter called 'The Lessor'
+of the O",DATE,0.95,{{DATE_1}}
+671,675,....,"ease (for a Term of Years) Rent Agreement
+This Deed of Lease is made at.... this","day of .... between A of .... hereinafter called 'The Lessor'
+of the One Part a",DATE,0.95,{{DATE_2}}
+683,687,....,"Term of Years) Rent Agreement
+This Deed of Lease is made at.... this.... day of","between A of .... hereinafter called 'The Lessor'
+of the One Part and B also of",DATE,0.95,{{DATE_3}}
+701,705,....,"t Agreement
+This Deed of Lease is made at.... this.... day of .... between A of","hereinafter called 'The Lessor'
+of the One Part and B also of.... hereinafter c",DATE,0.95,{{DATE_4}}
+767,771,....,"between A of .... hereinafter called 'The Lessor'
+of the One Part and B also of","hereinafter called 'The Lessee' of the Other Part.
+WHEREAS, the Lessor is absol",PARTY,0.95,{{PARTY_1}}
+1116,1120,....,"nt to the Lessee a lease in respect of the said land and
+premises for a term of","years in the manner hereinafter appearing.
+Now This Deed Witnesseth as Follows:",WITNESS,0.95,{{WITNESS_1}}
+1515,1519,....,"th hereby demise unto the Lessee all that
+the said land and premises situated at","…………..and described in the Schedule
+hereunder written (hereinafter for the brevi",PARTY,0.95,{{PARTY_2}}
+1762,1766,....,"the Lessee (and his heirs, executors, administrators and
+assigns) for a term of","years commencing from the 1st day of ...……….., 2000, but
+subject to the earlier",DATE,0.95,{{DATE_5}}
+1804,1807,...,"nistrators and
+assigns) for a term of .... years commencing from the 1st day of","……….., 2000, but
+subject to the earlier determination of this demise as hereinaf",DATE,0.95,{{DATE_6}}
+1981,1988,Rs ....,"nd yielding and
+paying therefor during the said term the monthly ground rent of","free and clear of all
+deductions and strictly in advance on or before the 5th d",BLANK,0.4,{{BLANK_1}}
+2175,2179,....,"ar
+month. The first of such monthly ground rent shall be paid on the 5th day of","and the
+subsequent rent to be paid on or before the 5th day of every succeeding",DATE,0.95,{{DATE_7}}
+2696,2700,....,"first of such monthly rent as hereinbefore provided shall
+be paid on the 5th of","and the subsequent rent shall be paid on the 5th day of
+every succeeding month",DATE,0.95,{{DATE_8}}
+2895,2899,....,"not paid on the due dates
+the Lessee shall pay interest thereon at the rate of","% per annum from the due
+date till payment, though the payment of Interest shal",DATE,0.95,{{DATE_9}}
+3679,3682,...,"nst all such payment. The annual
+Municipal and other taxes at present are Rs…………","c. To keep the buildings and structures on the demised premises ,in good and
+te",PRICE,0.95,{{PRICE_1}}
+5974,5978,....,"ayable in the manner hereinbefore
+mentioned shall be an arrears for the space of","months after the same shall have become
+due and payable on any of the said days",BLANK,0.4,{{BLANK_2}}
+7510,7514,....,"ut and the Lessee
+shall have failed to comply with or carry out the same within","month from the date of the
+receipt of by such notice.
+5. And it is hereby expre",DATE,0.95,{{DATE_10}}
+8541,8545,....,".
+THE SCHEDULE ABOVE REFERRED TO
+Signed and delivered by the
+Withinnamed Lessor","in the presence of ....
+Signed and delivered by the
+Withinnamed Lessee .... in",SIGNATURE,0.95,{{SIGNATURE_1}}
+8565,8569,....,"ERRED TO
+Signed and delivered by the
+Withinnamed Lessor .... in the presence of","Signed and delivered by the
+Withinnamed Lessee .... in the presence of ....",SIGNATURE,0.95,{{SIGNATURE_2}}
+8617,8621,....,"sor .... in the presence of ....
+Signed and delivered by the
+Withinnamed Lessee",in the presence of ....,SIGNATURE,0.95,{{SIGNATURE_3}}
+8641,8645,....,"of ....
+Signed and delivered by the
+Withinnamed Lessee .... in the presence of",,SIGNATURE,0.95,{{SIGNATURE_4}}

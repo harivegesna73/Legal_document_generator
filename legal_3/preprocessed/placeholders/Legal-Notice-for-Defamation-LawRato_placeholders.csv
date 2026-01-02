@@ -1,0 +1,61 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+101,106,_____,"- LEGAL NOTICE FOR DEFAMATION
+That I have been instructed by my client namely Sh",", son of _____ resident of _________ New
+Delhi to serve upon you legal notice fo",NAME,0.95,{{NAME_1}}
+115,120,_____,"FOR DEFAMATION
+That I have been instructed by my client namely Sh_____, son of","resident of _________ New
+Delhi to serve upon you legal notice for defamation o",NAME,0.95,{{NAME_2}}
+133,142,_________,"at I have been instructed by my client namely Sh_____, son of _____ resident of","New
+Delhi to serve upon you legal notice for defamation on the following legal",NAME,0.95,{{NAME_3}}
+469,474,_____,"ise, the said matter was
+patched up and AWT/ DHQ granted land comprising Khasra",", etc total measuring
+_____ situated in ______ New Delhi d to my client against",BLANK,0.4,{{BLANK_1}}
+496,501,_____,"tched up and AWT/ DHQ granted land comprising Khasra _____, etc total measuring",situated in ______ New Delhi d to my client against the consideration/exchange,PRICE,0.95,{{PRICE_1}}
+514,520,______,"DHQ granted land comprising Khasra _____, etc total measuring
+_____ situated in","New Delhi d to my client against the consideration/exchange of
+another land. Th",PRICE,0.95,{{PRICE_2}}
+632,642,__________,"t the consideration/exchange of
+another land. The said land was granted for the","and place of residence of
+______ of the said _____ and _________, which has alr",PRICE,0.95,{{PRICE_3}}
+669,675,______,er land. The said land was granted for the __________ and place of residence of,"of the said _____ and _________, which has already constructed at the time of
+c",BLANK,0.4,{{BLANK_2}}
+688,693,_____,"and was granted for the __________ and place of residence of
+______ of the said","and _________, which has already constructed at the time of
+compromise between",BLANK,0.4,{{BLANK_3}}
+698,707,_________,"anted for the __________ and place of residence of
+______ of the said _____ and",", which has already constructed at the time of
+compromise between the parties an",BLANK,0.4,{{BLANK_4}}
+909,920,___________,"ace and for
+any other public purposes.
+ That my client is the caretaker of said","property and used to serve _____ there
+at said ______ on regular basis.
+ That m",BLANK,0.4,{{BLANK_5}}
+948,953,_____,That my client is the caretaker of said ___________ property and used to serve,"there
+at said ______ on regular basis.
+ That my client being caretaker of the s",BLANK,0.4,{{BLANK_6}}
+968,974,______,"he caretaker of said ___________ property and used to serve _____ there
+at said","on regular basis.
+ That my client being caretaker of the said _______, enjoys a",BLANK,0.4,{{BLANK_7}}
+1037,1044,_______,"re
+at said ______ on regular basis.
+ That my client being caretaker of the said",", enjoys a very good reputation, respect,
+and honor not only in the eyes of inha",BLANK,0.4,{{BLANK_8}}
+1599,1607,________,lient filed a suit for declaration and permanent injunction before the Court of,", Civil Judge, Delhi in which the SHO P.S _____, Delhi was also made the party i",NAME,0.95,{{NAME_4}}
+1649,1654,_____,"njunction before the Court of
+________, Civil Judge, Delhi in which the SHO P.S",", Delhi was also made the party in
+the suit.
+ That the summons was issued to all",NAME,0.95,{{NAME_5}}
+1766,1771,_____,"in
+the suit.
+ That the summons was issued to all the parties including SHO, P.S",", Delhi.
+ That the said suit is pending adjudication before the Court of _______",NAME,0.95,{{NAME_6}}
+1844,1851,_______,"S _____, Delhi.
+ That the said suit is pending adjudication before the Court of",", the Learned Civil
+Judge, Delhi, in which you submitted comments/report before",BLANK,0.4,{{BLANK_9}}
+2082,2091,_________,"ient shocked to see that you have written in the said report that my client
+is """,""" and wants to usurp the land of valuing in billions.
+ That you have leveled ser",BLANK,0.4,{{BLANK_10}}
+4228,4245,_________________,"retained in my office for further necessary action.
+Counsel(s)
+ADVOCATE
+ADDRESS:",,ADDRESS,0.95,{{ADDRESS_1}}

@@ -1,0 +1,7 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+69,73,____,"IN THE COURT OF
+THE CIVIL JUDGE(Name of the judge)
+Civil Suit No. /20","…Plaintiff
+Vs.
+…Defendants
+An application for an interim injunction under Order",BLANK,0.4,{{BLANK_1}}

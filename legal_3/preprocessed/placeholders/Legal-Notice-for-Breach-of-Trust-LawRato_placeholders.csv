@@ -1,0 +1,52 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+66,79,_____________,"LEGAL NOTICE FOR BREACH OF TRUST
+REGD.A.D.
+SUB.: LEGAL NOTICE
+To,","Dear Sir/Madam,
+Pursuant to the instructions from and on behalf of my client
+__",BLANK,0.4,{{BLANK_1}}
+157,176,___________________,"__
+Dear Sir/Madam,
+Pursuant to the instructions from and on behalf of my client",", through its _____________, I do hereby serve you with
+the following Legal Noti",BLANK,0.4,{{BLANK_2}}
+190,203,_____________,"e instructions from and on behalf of my client
+___________________, through its",", I do hereby serve you with
+the following Legal Notice: -
+1- That my client is",BLANK,0.4,{{BLANK_3}}
+285,296,___________,"I do hereby serve you with
+the following Legal Notice: -
+1- That my client is a","firm/individual under the name and style of
+M/s ______________________.
+2- That",BLANK,0.4,{{BLANK_4}}
+345,367,______________________,"That my client is a ___________ firm/individual under the name and style of
+M/s",".
+2- That my client is engaged in the business of __________ of the ___ etc.
+3-",BLANK,0.4,{{BLANK_5}}
+417,427,__________,"of
+M/s ______________________.
+2- That my client is engaged in the business of","of the ___ etc.
+3- That my client had by way of contract dated _______ entruste",DATE,0.95,{{DATE_1}}
+435,438,___,"____________.
+2- That my client is engaged in the business of __________ of the","etc.
+3- That my client had by way of contract dated _______ entrusted my client",DATE,0.95,{{DATE_2}}
+491,498,_______,"ss of __________ of the ___ etc.
+3- That my client had by way of contract dated","entrusted my client's
+goods/products in your warehouse which were to be returne",DATE,0.95,{{DATE_3}}
+864,877,Rs. _________,"re the
+cause of action arises.
+5- That in spite of acknowledging the payment of","/- by my client,
+you have miserably failed to return all of the goods/products g",BLANK,0.4,{{BLANK_6}}
+1084,1096,Rs. ________,6- That thus you are liable to return all the goods and pay the total amount of,"/- to my above-named client and my above-named client.
+7- That my client request",PRICE,0.95,{{PRICE_1}}
+1386,1400,"Rs.
+__________","ds.
+I, therefore, through this Notice finally call upon you to pay to my client","/-. along with future interest @ __ % p.a. from the date of notice till
+actual r",DATE,0.95,{{DATE_4}}
+1539,1547,Rs. ____,"notice till
+actual realization of the said amount, together with notice fee of","/- to
+my client either in cash or by demand draft or Cheque whichever mode suits",PRICE,0.95,{{PRICE_2}}
+2082,2094,____________,"otice has been preserved in my office for record and future
+course of action.
+
+(",")
+ADVOCATE",ADVOCATE,0.95,{{ADVOCATE_1}}

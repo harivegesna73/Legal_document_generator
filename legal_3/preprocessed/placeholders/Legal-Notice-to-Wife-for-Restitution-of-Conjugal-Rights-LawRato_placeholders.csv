@@ -1,0 +1,23 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+20,24,____,Ref. No……………. Dated,", __________
+REGD.A.D.
+SUB.: LEGAL NOTICE FOR RESTITUTION OF CONJUGAL RIGHTS
+To,",DATE,0.95,{{DATE_1}}
+26,36,__________,"Ref. No……………. Dated ____,","REGD.A.D.
+SUB.: LEGAL NOTICE FOR RESTITUTION OF CONJUGAL RIGHTS
+To,
+[Spouse's N",DATE,0.95,{{DATE_2}}
+242,261,___________________,"]
+Dear Sir/Madam,
+Pursuant to the instructions from and on behalf of my client,",",
+resident of _________________, I do hereby serve you with the following Legal",ADDRESS,0.95,{{ADDRESS_1}}
+275,292,_________________,"instructions from and on behalf of my client, ___________________,
+resident of",", I do hereby serve you with the following Legal Notice:
+That my client, ______,",ADDRESS,0.95,{{ADDRESS_2}}
+365,371,______,"_______, I do hereby serve you with the following Legal Notice:
+That my client,",", and you, ______, were lawfully married on [Date of Marriage] as per
+[customs/l",DATE,0.95,{{DATE_3}}
+382,388,______,"eby serve you with the following Legal Notice:
+That my client, ______, and you,",", were lawfully married on [Date of Marriage] as per
+[customs/laws under which t",DATE,0.95,{{DATE_4}}
+2070,2082,____________,also advised to keep a copy safe as you would be asked to produce it in court.,ADVOCATE,ADVOCATE,0.95,{{ADVOCATE_1}}

@@ -1,0 +1,112 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+682,697,_______________,"E COMPANY TO BE INCORPORATED FOR A
+PARTICULAR PROJECT
+THIS AGREEMENT executed at","on the day of___________________
+BETWEEN: M/S. ABC PRIVATE LIMITED.(herein afte",DATE,0.95,{{DATE_1}}
+711,730,___________________,"FOR A
+PARTICULAR PROJECT
+THIS AGREEMENT executed at_______________ on the day of","BETWEEN: M/S. ABC PRIVATE LIMITED.(herein after referred to as the ""ABC"", which",DATE,0.95,{{DATE_2}}
+1181,1201,____________________,"le and assigns);
+WITNESSES AS FOLLOWS:
+I. WHEREAS ABC is engaged in business of","and have the necessary
+experience and expertise in that field;
+II. WHEREAS the",WITNESS,0.95,{{WITNESS_1}}
+1295,1331,____________________________________,"necessary
+experience and expertise in that field;
+II. WHEREAS the XYZ are doing","and have the
+necessary experience and expertise in that field;
+III. WHEREAS the",BLANK,0.4,{{BLANK_1}}
+1462,1492,______________________________,"that field;
+III. WHEREAS the parties hereto have decided to float a project of","( hereinafter referred to as the ""PROJECT"");
+IV. WHEREAS ABC and XYZ both havin",BLANK,0.4,{{BLANK_2}}
+2187,2207,____________________,"any in the State of India, with
+the principle object, inter alia, being that of",";
+VI. WHEREAS ABC and XYZ are desirous of recording the Agreement with regard th",BLANK,0.4,{{BLANK_3}}
+3254,3263,_________,"Z and _% belonging to ABC;
+4. The Company shall be incorporated in the State of",", after following all the provisions of
+the Companies Act, including any amendme",BLANK,0.4,{{BLANK_4}}
+3479,3489,__________,"ereof. The Registered Office of the Joint Venture Company shall be situated at """,""", ___,
+________ Road, ___________________;
+5. It is agreed between the Parties",ADDRESS,0.95,{{ADDRESS_1}}
+3492,3495,___,"gistered Office of the Joint Venture Company shall be situated at ""__________"",",",
+________ Road, ___________________;
+5. It is agreed between the Parties hereto",ADDRESS,0.95,{{ADDRESS_2}}
+3497,3505,________,"red Office of the Joint Venture Company shall be situated at ""__________"", ___,","Road, ___________________;
+5. It is agreed between the Parties hereto that the",ADDRESS,0.95,{{ADDRESS_3}}
+3512,3531,___________________,"he Joint Venture Company shall be situated at ""__________"", ___,
+________ Road,",";
+5. It is agreed between the Parties hereto that the said Company shall have as",ADDRESS,0.95,{{ADDRESS_4}}
+3714,3783,_____________________________________________________________________,recorded in the Memorandum of Association & Articles of Association inter alia,";
+6. It is agreed between the Parties hereto that the authorised capital of the",BLANK,0.4,{{BLANK_5}}
+3885,3894,Rs.______,een the Parties hereto that the authorised capital of the said Company shall be,/- (Rupees _______only) divided into ______equity share of Rs.__________ /- (Ru,PRICE,0.95,{{PRICE_1}}
+3906,3913,_______,"o that the authorised capital of the said Company shall be
+Rs.______ /- (Rupees","only) divided into ______equity share of Rs.__________ /- (Rupees
+_________only)",PRICE,0.95,{{PRICE_2}}
+3932,3938,______,"tal of the said Company shall be
+Rs.______ /- (Rupees _______only) divided into","equity share of Rs.__________ /- (Rupees
+_________only) each;
+7. The Parties her",PRICE,0.95,{{PRICE_3}}
+3954,3967,Rs.__________,"y shall be
+Rs.______ /- (Rupees _______only) divided into ______equity share of","/- (Rupees
+_________only) each;
+7. The Parties hereto shall jointly approve the",PRICE,0.95,{{PRICE_4}}
+3979,3988,_________,Rupees _______only) divided into ______equity share of Rs.__________ /- (Rupees,"only) each;
+7. The Parties hereto shall jointly approve the Memorandum and Artic",PRICE,0.95,{{PRICE_5}}
+4263,4266,___,"above;
+8. ABC shall on incorporation of the Joint Venture Company subscribe to","% of the authorised
+share capital and the XYZ shall on the incorporation of the",BLANK,0.4,{{BLANK_6}}
+5300,5312,____________,"re
+Company, ABC and XYZ shall always have equal representation on the Board. Mr.",shall be the Nominee Director of ABC and Mr._________________ of XYZ Group bein,NAME,0.95,{{NAME_1}}
+5357,5374,_________________,"ation on the Board. Mr.____________
+shall be the Nominee Director of ABC and Mr.","of XYZ Group being the First
+Directors who shall hold the Office for entire per",NAME,0.95,{{NAME_2}}
+5570,5576,______,"both of them will
+not be liable for retirement. The number of Directors will be","in total, ___ from ABC and
+_____from XYZ;
+11. It is further agreed between the P",BLANK,0.4,{{BLANK_7}}
+5586,5589,___,"l
+not be liable for retirement. The number of Directors will be ______in total,","from ABC and
+_____from XYZ;
+11. It is further agreed between the Parties that i",BLANK,0.4,{{BLANK_8}}
+5603,5608,_____,"or retirement. The number of Directors will be ______in total, ___ from ABC and","from XYZ;
+11. It is further agreed between the Parties that in the event of any",BLANK,0.4,{{BLANK_9}}
+7127,7171,____________________________________________,"he Board of Directors;
+b. Responsible for the Co-ordination of the Work; and
+c.","The Board of Directors may from time to
+time change the existing Executive Comm",BLANK,0.4,{{BLANK_10}}
+7678,7688,__________,"ision, ABC and XYZ
+agree that the matter in controversy shall be referred to Mr.","with regards to matter
+relating to _________________________ and _____ Mr._____",NAME,0.95,{{NAME_3}}
+7724,7749,_________________________,"ntroversy shall be referred to Mr.__________ with regards to matter
+relating to","and _____ Mr._____ with regards to matter relating
+____________________________",NAME,0.95,{{NAME_4}}
+7754,7759,_____,"Mr.__________ with regards to matter
+relating to _________________________ and","Mr._____ with regards to matter relating
+_________________________________ who",NAME,0.95,{{NAME_5}}
+7763,7768,_____,"_____ with regards to matter
+relating to _________________________ and _____ Mr.","with regards to matter relating
+_________________________________ who shall mak",NAME,0.95,{{NAME_6}}
+7801,7834,_________________________________,to _________________________ and _____ Mr._____ with regards to matter relating,"who shall make an interim decision which may be subject to
+arbitration if the p",NAME,0.95,{{NAME_7}}
+10804,10818,______________,"Project.
+27. Neither ABC nor XYZ shall enter into any separate agreement/s with","for
+services in connection with this Project as long as the association between",BLANK,0.4,{{BLANK_11}}
+15673,15679,______,"be. The nature of expenses permitted for reimbursement are set
+out in Annexure","hereto;
+39. The Parties hereto agree that on the incorporation of the said Comp",BLANK,0.4,{{BLANK_12}}
+22001,22042,_________________________________________,"far as the registered Office of the Company is concerned, the
+same shall be at","or at mutually agreed place
+provided always that the Registered Office shall be",BLANK,0.4,{{BLANK_13}}
+22125,22135,__________,"at mutually agreed place
+provided always that the Registered Office shall be at","State of _________, India;
+58. It is further agreed between the Parties hereto",BLANK,0.4,{{BLANK_14}}
+22145,22154,_________,"lace
+provided always that the Registered Office shall be at __________ State of",", India;
+58. It is further agreed between the Parties hereto that during the exi",BLANK,0.4,{{BLANK_15}}
+28505,28522,_________________,"96 and
+the venue of such Arbitration proceedings shall be held and conducted in","alone;
+71. This Agreement shall be binding upon the Parties hereto and their suc",BLANK,0.4,{{BLANK_16}}
+29339,29359,____________________,"es hereto;
+74. It is agreed by and between the Parties hereto that the Courts at","alone
+shall have jurisdiction with regards to this Agreement and the seat of Ar",BLANK,0.4,{{BLANK_17}}
+29458,29467,_________,urisdiction with regards to this Agreement and the seat of Arbitration shall be,"and the Arbitration proceedings shall be in English; IN WITNESS WHEREOF, the PA",WITNESS,0.95,{{WITNESS_2}}

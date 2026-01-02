@@ -1,0 +1,90 @@
+**SHAREHOLDERS AGREEMENT**
+
+This Shareholders Agreement (the "Agreement") is made and entered into this [Date] by and between:
+
+1. Alice Johnson, residing at [Alice Johnson's Address], hereinafter referred to as "Shareholder A";
+
+2. Bob Williams, residing at [Bob Williams' Address], hereinafter referred to as "Shareholder B"; and
+
+3. XYZ Innovations Ltd., a company incorporated under the laws of India with its registered office at 123 Tech Park, Mumbai, Maharashtra, India, hereinafter referred to as "Shareholder C".
+
+Shareholder A, Shareholder B, and Shareholder C are collectively referred to as the "Shareholders" and individually as a "Shareholder".
+
+**1. DEFINITIONS**
+
+In this Agreement, unless the context otherwise requires:
+
+* "Company" means XYZ Innovations Ltd., a company incorporated under the laws of India.
+* "Shares" means the shares in the issued share capital of the Company.
+* "Agreement" means this Shareholders Agreement.
+* "ROFR" means Right of First Refusal.
+
+**2. PARTIES**
+
+This Agreement is entered into by and between the Shareholders as identified above.
+
+**3. SHARE CAPITAL**
+
+The issued and paid-up share capital of the Company is INR 10,000,000, divided into 1000 shares of INR 10,000 each. The shareholding is as follows:
+
+* Shareholder A: 400 shares (40%)
+* Shareholder B: 300 shares (30%)
+* Shareholder C: 300 shares (30%)
+
+Each Shareholder's capital contribution is as follows:
+
+* Shareholder A: INR 5,000,000
+* Shareholder B: INR 3,000,000
+* Shareholder C: INR 2,000,000
+
+**4. MANAGEMENT OF THE COMPANY**
+
+4.1 The Board of Directors of the Company shall consist of three (3) members, with voting rights proportional to each Shareholder's percentage of shareholding.
+
+4.2 [Optional: Add details about the initial Board of Directors, their terms, and appointment procedures.]
+
+4.3 The Shareholders agree to cooperate in good faith in the management and operation of the Company.  Major corporate decisions, such as [list examples:  acquisitions, mergers, significant capital expenditures, changes to the business plan], shall require the affirmative vote of at least two-thirds (2/3) of the Shareholders.
+
+**5. TRANSFER OF SHARES**
+
+5.1 **Right of First Refusal (ROFR):**  Before any Shareholder may offer its Shares for sale or transfer to any third party, it shall first offer such Shares to the other Shareholders in proportion to their existing shareholdings, at the same price and terms offered to the third party.  The offer shall remain open for [Number] days.  If the other Shareholders do not accept the offer within the stipulated time, the Shareholder may then sell the Shares to the third party.
+
+5.2 **Buy-Sell Provision:** Upon the occurrence of certain trigger events, such as [List Trigger Events, e.g., death of a Shareholder, bankruptcy of a Shareholder, a deadlock on the Board of Directors], the Shareholders agree to a buy-sell mechanism where the other Shareholders shall have the right to purchase the Shares of the triggering Shareholder at a fair market value, as determined by [Method of Valuation, e.g., independent valuation by a mutually agreed upon appraiser].
+
+**6. DISPUTE RESOLUTION**
+
+Any disputes arising under or in connection with this Agreement shall first be resolved through good-faith mediation.  If mediation fails to resolve the dispute within [Number] days, the dispute shall be settled by arbitration in accordance with the Indian Arbitration and Conciliation Act, 1996. The seat of arbitration shall be Mumbai. The arbitration shall be conducted in English.
+
+**7. CONFIDENTIALITY**
+
+Each Shareholder agrees to maintain the confidentiality of the Company's trade secrets, financial data, and other sensitive information.  This obligation shall survive the termination of this Agreement.
+
+**8. GOVERNING LAW**
+
+This Agreement shall be governed by and construed in accordance with the laws of India.
+
+**9. ENTIRE AGREEMENT**
+
+This Agreement constitutes the entire agreement between the parties with respect to the subject matter hereof and supersedes all prior or contemporaneous communications and proposals, whether oral or written.
+
+**10. SEVERABILITY**
+
+If any provision of this Agreement is held to be invalid or unenforceable, such provision shall be struck and the remaining provisions shall be enforced.
+
+**11. COUNTERPARTS**
+
+This Agreement may be executed in counterparts, each of which shall be deemed an original, but all of which together shall constitute one and the same instrument.
+
+
+**IN WITNESS WHEREOF,** the parties have executed this Agreement as of the date first written above.
+
+
+_________________________                     _________________________                     _________________________
+Alice Johnson                                    Bob Williams                                     XYZ Innovations Ltd.
+Shareholder A                                    Shareholder B                                     Shareholder C
+
+By: _________________________
+     [Name and Title]
+
+
+This is a sample Shareholders Agreement and should be reviewed and modified by legal counsel to ensure it meets the specific needs and circumstances of the parties involved.  It does not constitute legal advice.

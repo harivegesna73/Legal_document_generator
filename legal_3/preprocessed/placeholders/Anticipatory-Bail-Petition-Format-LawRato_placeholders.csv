@@ -1,0 +1,33 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+25,59,__________________________________,BEFORE THE HIGH COURT AT,"IN THE MATTER OF:
+STATE
+VS
+_____________________
+(FIR Number: _________)
+Under",BLANK,0.4,{{BLANK_1}}
+87,108,_____________________,"THE HIGH COURT AT __________________________________
+IN THE MATTER OF:
+STATE
+VS","(FIR Number: _________)
+Under Section: (_____________________)
+Police Station:",BLANK,0.4,{{BLANK_2}}
+122,131,_________,"_________________
+IN THE MATTER OF:
+STATE
+VS
+_____________________
+(FIR Number:",")
+Under Section: (_____________________)
+Police Station: (______________________",BLANK,0.4,{{BLANK_3}}
+149,170,_____________________,"TTER OF:
+STATE
+VS
+_____________________
+(FIR Number: _________)
+Under Section: (",")
+Police Station: (______________________)
+APPLICATION U/S 438 CRPC FOR GRANT OF",BLANK,0.4,{{BLANK_4}}
+189,211,______________________,"(FIR Number: _________)
+Under Section: (_____________________)
+Police Station: (",")
+APPLICATION U/S 438 CRPC FOR GRANT OF ANTICIPATORY BAIL ON BEHALF OF THE ACCUS",BLANK,0.4,{{BLANK_5}}

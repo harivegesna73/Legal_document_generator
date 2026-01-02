@@ -1,0 +1,66 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+468,472,....,"m - Consult the
+
+Draft of Leave and License Agreement
+This Agreement is made at","this .... day of ……...., 20___, between Mr. A hereinafter referred
+to as 'the L",DATE,0.95,{{DATE_1}}
+478,482,....,"t the
+
+Draft of Leave and License Agreement
+This Agreement is made at .... this","day of ……...., 20___, between Mr. A hereinafter referred
+to as 'the Licensor' o",DATE,0.95,{{DATE_2}}
+492,496,....,"f Leave and License Agreement
+This Agreement is made at .... this .... day of ……",", 20___, between Mr. A hereinafter referred
+to as 'the Licensor' of the One Part",DATE,0.95,{{DATE_3}}
+500,503,___,"and License Agreement
+This Agreement is made at .... this .... day of ……...., 20",", between Mr. A hereinafter referred
+to as 'the Licensor' of the One Part and Mr",DATE,0.95,{{DATE_4}}
+737,740,...,"as follows;
+WHEREAS the Licensor is the owner of a piece of land at ………………………………","bearing
+Survey No ... with a building consisting of …………. floor .... having bui",BLANK,0.4,{{BLANK_1}}
+759,762,...,"e Licensor is the owner of a piece of land at ………………………………... bearing
+Survey No",with a building consisting of …………. floor .... having built up area of about ..,BLANK,0.4,{{BLANK_2}}
+805,809,....,"………………………………... bearing
+Survey No ... with a building consisting of …………. floor","having built up area of about .... square
+feet.
+AND WHEREAS the Licensee has ap",BLANK,0.4,{{BLANK_3}}
+840,844,....,.. with a building consisting of …………. floor .... having built up area of about,"square
+feet.
+AND WHEREAS the Licensee has approached the licensor with a reques",BLANK,0.4,{{BLANK_4}}
+995,999,....,"a request to allow the Licensee to
+temporarily occupy and use a portion of the","floor of the said building, admeasuring about ....
+square feet for carrying on",BLANK,0.4,{{BLANK_5}}
+1046,1050,....,"upy and use a portion of the .... floor of the said building, admeasuring about","square feet for carrying on his .... business, on leave and license basis until",BLANK,0.4,{{BLANK_6}}
+1083,1087,....,"or of the said building, admeasuring about ....
+square feet for carrying on his","business, on leave and license basis until the Licensee gets other
+more suitabl",BLANK,0.4,{{BLANK_7}}
+1666,1670,....,"license to the Licensee to occupy and use the said portion
+of the ground floor/","floor of the said building of the Licensor (hereinafter referred to as the
+Lice",BLANK,0.4,{{BLANK_8}}
+1800,1804,....,"nafter referred to as the
+Licensed Premises) for a period of eleven months from","The Licensee agrees to vacate the said
+premises even earlier If the Licensee se",BLANK,0.4,{{BLANK_9}}
+2024,2028,....,"premises are situated.
+2. The Licensee shall pay to the Licensor a sum of Rs………","per month (calculated at the rate of
+Rs……….... per square foot) as License fee",PRICE,0.95,{{PRICE_1}}
+2071,2075,....,"ay to the Licensor a sum of Rs……….... per month (calculated at the rate of
+Rs………",per square foot) as License fee or compensation to be paid in advance for each,PRICE,0.95,{{PRICE_2}}
+2178,2182,....,"cense fee or compensation to be paid in advance for each month
+on or before the","day of each month.
+3. All the Municipal taxes and other taxes and levies in res",DATE,0.95,{{DATE_5}}
+5682,5686,....,"day and year first hereinabove
+written.
+Signed by the withinnamed Licensor Shri","in the presence of ....
+Signed by the within named Licensee Shri ....
+in the pr",DATE,0.95,{{DATE_6}}
+5706,5710,....,"nabove
+written.
+Signed by the withinnamed Licensor Shri ....
+in the presence of","Signed by the within named Licensee Shri ....
+in the presence of ....",NAME,0.95,{{NAME_1}}
+5752,5756,....,"nsor Shri ....
+in the presence of ....
+Signed by the within named Licensee Shri",in the presence of ....,NAME,0.95,{{NAME_2}}
+5776,5780,....,"esence of ....
+Signed by the within named Licensee Shri ....
+in the presence of",,NAME,0.95,{{NAME_3}}

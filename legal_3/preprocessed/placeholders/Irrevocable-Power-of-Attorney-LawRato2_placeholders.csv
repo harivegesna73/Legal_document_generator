@@ -1,0 +1,6 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+3365,3368,...,"E…………………………have hereunto set my/our hand(s)
+this………….day of…………..in the year ………","(…………….)
+(…………….)
+Signature
+THIS POWER OF ATTORNEY was this………..day of……… produ",DATE,0.95,{{DATE_1}}

@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Python
+.venv/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Secrets
+backend/.env
+
+# Node / Next.js
+**/node_modules/
+**/.next/
+
+# Local editor
+.vscode/
+
+# Optional: large generated artifacts (keep if you want runtime out-of-the-box)
+# Uncomment if you do NOT want to commit the FAISS/embedding artifacts
+# legal_3/index_prep/embeddings.npy
+# legal_3/index_prep/faiss_index
+# legal_3/index_prep/*.csv
+
+# Optional: preprocessed outputs (not required to run the app)
+# legal_3/preprocessed/

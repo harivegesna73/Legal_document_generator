@@ -1,0 +1,171 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+337,341,....,"Consult the best Wills
+
+DRAFT OF DEED OF FAMILY TRUST
+This Deed of Trust made at","this.... day of.... between
+(1).... (2).... (3).... (4).... (5)....
+(6).... (7)",DATE,0.95,{{DATE_1}}
+346,350,....,"he best Wills
+
+DRAFT OF DEED OF FAMILY TRUST
+This Deed of Trust made at.... this","day of.... between
+(1).... (2).... (3).... (4).... (5)....
+(6).... (7).... all",DATE,0.95,{{DATE_2}}
+357,361,....,"ls
+
+DRAFT OF DEED OF FAMILY TRUST
+This Deed of Trust made at.... this.... day of","between
+(1).... (2).... (3).... (4).... (5)....
+(6).... (7).... all of.... here",DATE,0.95,{{DATE_3}}
+373,377,....,"D OF FAMILY TRUST
+This Deed of Trust made at.... this.... day of.... between
+(1)","(2).... (3).... (4).... (5)....
+(6).... (7).... all of.... hereinafter referred",DATE,0.95,{{DATE_4}}
+381,385,....,"ILY TRUST
+This Deed of Trust made at.... this.... day of.... between
+(1).... (2)","(3).... (4).... (5)....
+(6).... (7).... all of.... hereinafter referred to as t",DATE,0.95,{{DATE_5}}
+389,393,....,"T
+This Deed of Trust made at.... this.... day of.... between
+(1).... (2).... (3)","(4).... (5)....
+(6).... (7).... all of.... hereinafter referred to as the SETTL",DATE,0.95,{{DATE_6}}
+397,401,....,"eed of Trust made at.... this.... day of.... between
+(1).... (2).... (3).... (4)","(5)....
+(6).... (7).... all of.... hereinafter referred to as the SETTLORS of t",DATE,0.95,{{DATE_7}}
+405,409,....,"rust made at.... this.... day of.... between
+(1).... (2).... (3).... (4).... (5)","(6).... (7).... all of.... hereinafter referred to as the SETTLORS of the
+One P",DATE,0.95,{{DATE_8}}
+413,417,....,"e at.... this.... day of.... between
+(1).... (2).... (3).... (4).... (5)....
+(6)","(7).... all of.... hereinafter referred to as the SETTLORS of the
+One Part and",DATE,0.95,{{DATE_9}}
+421,425,....,"this.... day of.... between
+(1).... (2).... (3).... (4).... (5)....
+(6).... (7)","all of.... hereinafter referred to as the SETTLORS of the
+One Part and (I)....",DATE,0.95,{{DATE_10}}
+432,436,....,"ay of.... between
+(1).... (2).... (3).... (4).... (5)....
+(6).... (7).... all of","hereinafter referred to as the SETTLORS of the
+One Part and (I).... (2).... (3)",BLANK,0.4,{{BLANK_1}}
+500,504,....,").... all of.... hereinafter referred to as the SETTLORS of the
+One Part and (I)","(2).... (3).... hereinafter referred to as the Trustees of
+the other part.
+WHER",BLANK,0.4,{{BLANK_2}}
+508,512,....,"l of.... hereinafter referred to as the SETTLORS of the
+One Part and (I).... (2)","(3).... hereinafter referred to as the Trustees of
+the other part.
+WHEREAS
+1. T",BLANK,0.4,{{BLANK_3}}
+516,520,....,"hereinafter referred to as the SETTLORS of the
+One Part and (I).... (2).... (3)","hereinafter referred to as the Trustees of
+the other part.
+WHEREAS
+1. The settl",BLANK,0.4,{{BLANK_4}}
+661,665,....,"HEREAS
+1. The settlors are the erstwhile members of a Joint family consisting of",",....
+&.... as brothers and the remaining.... to.... as their respective sons an",BLANK,0.4,{{BLANK_5}}
+666,670,....,"S
+1. The settlors are the erstwhile members of a Joint family consisting of....,",&.... as brothers and the remaining.... to.... as their respective sons and gra,BLANK,0.4,{{BLANK_6}}
+672,676,....,"he settlors are the erstwhile members of a Joint family consisting of....,....
+&",as brothers and the remaining.... to.... as their respective sons and grandsons,BLANK,0.4,{{BLANK_7}}
+706,710,....,"ers of a Joint family consisting of....,....
+&.... as brothers and the remaining","to.... as their respective sons and grandsons,
+all being majors and they are th",BLANK,0.4,{{BLANK_8}}
+713,717,....,"a Joint family consisting of....,....
+&.... as brothers and the remaining.... to","as their respective sons and grandsons,
+all being majors and they are the only",BLANK,0.4,{{BLANK_9}}
+954,958,....,"mily owns an ancestral House together with the land apartment in village/town
+of","in Dist.... in State of....
+3. ...., &.... and their respective sons and grands",ADDRESS,0.95,{{ADDRESS_1}}
+966,970,....,"ancestral House together with the land apartment in village/town
+of.... in Dist","in State of....
+3. ...., &.... and their respective sons and grandsons are livi",ADDRESS,0.95,{{ADDRESS_2}}
+982,986,....,"together with the land apartment in village/town
+of.... in Dist.... in State of","3. ...., &.... and their respective sons and grandsons are living separate at d",BLANK,0.4,{{BLANK_10}}
+990,994,....,"r with the land apartment in village/town
+of.... in Dist.... in State of....
+3.",", &.... and their respective sons and grandsons are living separate at different",BLANK,0.4,{{BLANK_11}}
+997,1001,....,"the land apartment in village/town
+of.... in Dist.... in State of....
+3. ...., &","and their respective sons and grandsons are living separate at different
+Towns/",BLANK,0.4,{{BLANK_12}}
+1624,1628,....,"the
+members of the said family.
+6. The said family has a family Deity of Goddess","and the family has installed the same in
+one of the rooms of the said house.
+7.",ADDRESS,0.95,{{ADDRESS_3}}
+1975,1981,Rs....,"ivate
+Trust of the said property.
+8. The Settlers have also collected a Fund of","as the initial fund or Corpus to meet the
+expenses of maintaining the said hous",BLANK,0.4,{{BLANK_13}}
+2115,2119,....,"maintaining the said house and to worship the said idol.
+9. It is proposed that",",....,...., will act as the first Trustees of the Trust and the
+settlers have pr",ADDRESS,0.95,{{ADDRESS_4}}
+2120,2124,....,"taining the said house and to worship the said idol.
+9. It is proposed that....,",",...., will act as the first Trustees of the Trust and the
+settlers have propose",ADDRESS,0.95,{{ADDRESS_5}}
+2125,2129,....,"ng the said house and to worship the said idol.
+9. It is proposed that....,....,",", will act as the first Trustees of the Trust and the
+settlers have proposed to",ADDRESS,0.95,{{ADDRESS_6}}
+2238,2242,....,"ees of the Trust and the
+settlers have proposed to transfer the said property to",",.... &.... as Trustees to hold
+the property for the benefit of the said family",BLANK,0.4,{{BLANK_14}}
+2243,2247,....,"f the Trust and the
+settlers have proposed to transfer the said property to....,","&.... as Trustees to hold
+the property for the benefit of the said family in th",BLANK,0.4,{{BLANK_15}}
+2249,2253,....,"Trust and the
+settlers have proposed to transfer the said property to....,.... &","as Trustees to hold
+the property for the benefit of the said family in the mann",BLANK,0.4,{{BLANK_16}}
+2574,2578,....,"y grant and transfer the said house with the
+land appurtenant thereto situate at","and more particularly described in the Schedule
+hereunder written and all the r",ADDRESS,0.95,{{ADDRESS_7}}
+2894,2900,Rs....,"he said property
+hereby granted unto the Trustees and also transfer the Fund of","Collected by the settlers
+TO HOLD the same to the use of and on the terms
+
+Here",BLANK,0.4,{{BLANK_17}}
+3245,3249,....,"rity
+in respect of the family house and the land.
+1. This Trust will be known as","Family Trust.
+2. The Trustees will protect, preserve and worship the idol of Go",ADDRESS,0.95,{{ADDRESS_8}}
+3334,3338,....,"ly Trust.
+2. The Trustees will protect, preserve and worship the idol of Goddess","installed in the said
+house and for that purpose make all arrangements for the s",ADDRESS,0.95,{{ADDRESS_9}}
+7693,7699,Rs....,"all policy decisions and any item of work involving an
+expenditure of more than","/- will have to be approved by all the trustees or a majority of
+them in any mee",BLANK,0.4,{{BLANK_18}}
+8625,8629,....,"UNDER WRITTEN
+THE SCHEDULE ABOVE REFERRED TO
+Signed by the within named
+Settlors","in the presence of....
+Signed by the within name
+Trustees....
+.... &
+in the pr",SIGNATURE,0.95,{{SIGNATURE_1}}
+8649,8653,....,"LE ABOVE REFERRED TO
+Signed by the within named
+Settlors....
+
+in the presence of","Signed by the within name
+Trustees....
+.... &
+in the presence of....",SIGNATURE,0.95,{{SIGNATURE_2}}
+8688,8692,....,"in named
+Settlors....
+
+in the presence of....
+Signed by the within name
+Trustees",".... &
+in the presence of....",SIGNATURE,0.95,{{SIGNATURE_3}}
+8693,8697,....,"med
+Settlors....
+
+in the presence of....
+Signed by the within name
+Trustees....","&
+in the presence of....",SIGNATURE,0.95,{{SIGNATURE_4}}
+8718,8722,....,"presence of....
+Signed by the within name
+Trustees....
+.... &
+in the presence of",,SIGNATURE,0.95,{{SIGNATURE_5}}

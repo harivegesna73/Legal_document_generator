@@ -1,0 +1,107 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+38,44,______,"GIFT DEED
+This deed of gift made this","Day of __________(month) ____________ (year) between;
+Mr. __________________, A",DATE,0.95,{{DATE_1}}
+52,62,__________,"GIFT DEED
+This deed of gift made this ______ Day of","(month) ____________ (year) between;
+Mr. __________________, Age ____years,
+Resi",DATE,0.95,{{DATE_2}}
+70,82,____________,"GIFT DEED
+This deed of gift made this ______ Day of __________(month)","(year) between;
+Mr. __________________, Age ____years,
+Resident of ____________",DATE,0.95,{{DATE_3}}
+103,121,__________________,"gift made this ______ Day of __________(month) ____________ (year) between;
+Mr.",", Age ____years,
+Resident of _____________________
+(Hereinafter called the ""Dono",DATE,0.95,{{DATE_4}}
+127,131,____,"y of __________(month) ____________ (year) between;
+Mr. __________________, Age","years,
+Resident of _____________________
+(Hereinafter called the ""Donor"") of the",DATE,0.95,{{DATE_5}}
+150,171,_____________________,"____________ (year) between;
+Mr. __________________, Age ____years,
+Resident of","(Hereinafter called the ""Donor"") of the One part
+And,
+Mr/Miss _________________",DATE,0.95,{{DATE_6}}
+234,253,___________________,"_________________
+(Hereinafter called the ""Donor"") of the One part
+And,
+Mr/Miss",", Age ____ years,
+Resident of __________________
+(Hereinafter called the ""Donee""",NAME,0.95,{{NAME_1}}
+259,263,____,"after called the ""Donor"") of the One part
+And,
+Mr/Miss ___________________, Age","years,
+Resident of __________________
+(Hereinafter called the ""Donee"") of the o",NAME,0.95,{{NAME_2}}
+283,301,__________________,") of the One part
+And,
+Mr/Miss ___________________, Age ____ years,
+Resident of","(Hereinafter called the ""Donee"") of the other part.
+Witnesseth as follows:
+1. I",NAME,0.95,{{NAME_3}}
+503,519,Rs._____________,"ion being son/daughter of Donor, the donor
+hereby assigns unto the donee sum of","(amount) and to have and to hold
+the same unto the donee absolutely.
+2. The pos",PRICE,0.95,{{PRICE_1}}
+614,630,Rs._____________,"o have and to hold
+the same unto the donee absolutely.
+2. The possession of the","(amount) vide cheque No. ________Drawn on
+_____________________ , _____________",PRICE,0.95,{{PRICE_2}}
+655,663,________,"e absolutely.
+2. The possession of the Rs._____________(amount) vide cheque No.","Drawn on
+_____________________ , _____________ Branch dated _/_/__ hereinabove d",PRICE,0.95,{{PRICE_3}}
+672,693,_____________________,The possession of the Rs._____________(amount) vide cheque No. ________Drawn on,", _____________ Branch dated _/_/__ hereinabove donated unto
+the donee and has",PRICE,0.95,{{PRICE_4}}
+696,709,_____________,"._____________(amount) vide cheque No. ________Drawn on
+_____________________ ,","Branch dated _/_/__ hereinabove donated unto
+the donee and has been physically",PRICE,0.95,{{PRICE_5}}
+892,909,Rs.______________,"e as absolute owner before
+execution of this Gift Deed.
+3. The said gift of the","(amount) has been accepted by Mr/Miss
+___________________________.
+4. The donor",PRICE,0.95,{{PRICE_6}}
+947,974,___________________________,3. The said gift of the Rs.______________(amount) has been accepted by Mr/Miss,".
+4. The donor from this date reserves no right or interest on the said sum here",PRICE,0.95,{{PRICE_7}}
+1493,1517,________________________,"ift in
+presence of witnesses.
+
+SIGNATURE, NAME AND Donor
+ADDRESS OF THE WITNESS","______________________ (______________________)
+______________________
+________",ADDRESS,0.95,{{ADDRESS_1}}
+1518,1540,______________________,"ses.
+
+SIGNATURE, NAME AND Donor
+ADDRESS OF THE WITNESS ________________________","(______________________)
+______________________
+______________________
+________",ADDRESS,0.95,{{ADDRESS_2}}
+1542,1564,______________________,"D Donor
+ADDRESS OF THE WITNESS ________________________
+______________________ (",")
+______________________
+______________________
+______________________ _________",ADDRESS,0.95,{{ADDRESS_3}}
+1566,1588,______________________,"ITNESS ________________________
+______________________ (______________________)","______________________
+______________________ _________________________
+_______",BLANK,0.4,{{BLANK_1}}
+1589,1611,______________________,"________
+______________________ (______________________)
+______________________","______________________ _________________________
+_______________________ (_____",BLANK,0.4,{{BLANK_2}}
+1612,1634,______________________,"________ (______________________)
+______________________
+______________________","_________________________
+_______________________ (__________________________)",BLANK,0.4,{{BLANK_3}}
+1635,1660,_________________________,"_________)
+______________________
+______________________
+______________________",_______________________ (__________________________),BLANK,0.4,{{BLANK_4}}
+1661,1684,_______________________,"_______
+______________________
+______________________ _________________________",(__________________________),BLANK,0.4,{{BLANK_5}}
+1686,1712,__________________________,"_____
+______________________ _________________________
+_______________________ (",),BLANK,0.4,{{BLANK_6}}

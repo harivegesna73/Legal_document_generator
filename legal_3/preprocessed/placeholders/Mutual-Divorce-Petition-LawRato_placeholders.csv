@@ -1,0 +1,85 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+525,529,....,"ing to state as follows;
+1. That the petitioners were married to each other at …","on
+dated.... according to the....rites and
+customs/ceremonies. Or before the Ma",DATE,0.95,{{DATE_1}}
+538,542,....,"as follows;
+1. That the petitioners were married to each other at ….... on
+dated","according to the....rites and
+customs/ceremonies. Or before the Marriage Regist",DATE,0.95,{{DATE_2}}
+559,563,....,"he petitioners were married to each other at ….... on
+dated.... according to the","rites and
+customs/ceremonies. Or before the Marriage Registrar …....(Name of Cit",DATE,0.95,{{DATE_3}}
+627,631,....,"rding to the....rites and
+customs/ceremonies. Or before the Marriage Registrar …","(Name of City/Town)
+2. That the petitioner no. 1 before marriage was …....and pe",BLANK,0.4,{{BLANK_1}}
+701,705,....,"trar …....(Name of City/Town)
+2. That the petitioner no. 1 before marriage was …","and petitioner no. 2 was
+…....
+➢ State the pre marital status of the parties whe",BLANK,0.4,{{BLANK_2}}
+731,735,....,"2. That the petitioner no. 1 before marriage was …....and petitioner no. 2 was
+…","➢ State the pre marital status of the parties whether bachelor/ spinster/
+divor",BLANK,0.4,{{BLANK_3}}
+2548,2552,....,"urt be pleased to dissolve the marriage between the
+petitioners, solemnized on …","by the decree of divorce by mutual consent under
+section …....
+
+b) Such other a",BLANK,0.4,{{BLANK_4}}
+2611,2615,....,", solemnized on ….... by the decree of divorce by mutual consent under
+section …","b) Such other and further relief's as this Hon'ble Court may deem fit and
+prop",BLANK,0.4,{{BLANK_5}}
+2759,2763,....,"eem fit and
+proper in the nature and circumstances of the case;
+VERIFICATION
+I …","age :.... years, residing at ….... the petitioner
+no. 1 do hereby solemnly decl",ADDRESS,0.95,{{ADDRESS_1}}
+2769,2773,....,"d
+proper in the nature and circumstances of the case;
+VERIFICATION
+I ….... age :","years, residing at ….... the petitioner
+no. 1 do hereby solemnly declare that w",ADDRESS,0.95,{{ADDRESS_2}}
+2794,2798,....,"d circumstances of the case;
+VERIFICATION
+I ….... age :.... years, residing at …","the petitioner
+no. 1 do hereby solemnly declare that what is stated in the fore",ADDRESS,0.95,{{ADDRESS_3}}
+3022,3026,....,"edge and belief save and except for the legal
+submission. Solemnly Declared at …","On this …....(Date)
+Signature of the petitioner no. 1
+Advocate
+I ….... age :...",DATE,0.95,{{DATE_4}}
+3036,3040,....,"f save and except for the legal
+submission. Solemnly Declared at …....
+On this …","(Date)
+Signature of the petitioner no. 1
+Advocate
+I ….... age :.... years, resid",DATE,0.95,{{DATE_5}}
+3093,3097,....,"ared at …....
+On this …....(Date)
+Signature of the petitioner no. 1
+Advocate
+I …","age :.... years, residing at ….... ..the
+petitioner no. 2 do hereby solemnly de",DATE,0.95,{{DATE_6}}
+3103,3107,....,"...
+On this …....(Date)
+Signature of the petitioner no. 1
+Advocate
+I ….... age :","years, residing at ….... ..the
+petitioner no. 2 do hereby solemnly declare that",DATE,0.95,{{DATE_7}}
+3128,3132,....,"ignature of the petitioner no. 1
+Advocate
+I ….... age :.... years, residing at …","..the
+petitioner no. 2 do hereby solemnly declare that what is stated in the fo",ADDRESS,0.95,{{ADDRESS_4}}
+3358,3362,....,"edge and belief save and except for the legal
+submission.
+Solemnly Declared at …","On this …....(Date)
+Signature of the petitioner no. 2
+Advocate
+Documents to be",DATE,0.95,{{DATE_8}}
+3372,3376,....,"f save and except for the legal
+submission.
+Solemnly Declared at …....
+On this …","(Date)
+Signature of the petitioner no. 2
+Advocate
+Documents to be attached :
+➢ I",DATE,0.95,{{DATE_9}}

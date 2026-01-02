@@ -1,0 +1,95 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+24,39,_______________,"LEGAL NOTICE
+Dated:
+To,","_______________
+_______________
+_______________
+Sub: Notice for Partition of Pr",DATE,0.95,{{DATE_1}}
+40,55,_______________,"LEGAL NOTICE
+Dated:
+To,
+_______________","_______________
+_______________
+Sub: Notice for Partition of Property bearing N",DATE,0.95,{{DATE_2}}
+56,71,_______________,"LEGAL NOTICE
+Dated:
+To,
+_______________
+_______________","_______________
+Sub: Notice for Partition of Property bearing No. _______.
+Dear",DATE,0.95,{{DATE_3}}
+72,87,_______________,"LEGAL NOTICE
+Dated:
+To,
+_______________
+_______________
+_______________","Sub: Notice for Partition of Property bearing No. _______.
+Dear Sir,
+Under inst",DATE,0.95,{{DATE_4}}
+138,145,_______,"_____________
+_______________
+Sub: Notice for Partition of Property bearing No.",".
+Dear Sir,
+Under instructions from and on behalf of my clients _________ son of",NAME,0.95,{{NAME_1}}
+209,218,_________,"ring No. _______.
+Dear Sir,
+Under instructions from and on behalf of my clients","son of _________
+resident of _______, the following legal notice is being serve",NAME,0.95,{{NAME_2}}
+226,235,_________,"Dear Sir,
+Under instructions from and on behalf of my clients _________ son of","resident of _______, the following legal notice is being served on you for your",NAME,0.95,{{NAME_3}}
+248,255,_______,"uctions from and on behalf of my clients _________ son of _________
+resident of",", the following legal notice is being served on you for your
+compliance: -
+1. Th",NAME,0.95,{{NAME_4}}
+338,348,__________,"he following legal notice is being served on you for your
+compliance: -
+1. That","wife of _________ resident of property bearing No.
+______ died on ________.
+2.",ADDRESS,0.95,{{ADDRESS_1}}
+357,366,_________,"notice is being served on you for your
+compliance: -
+1. That __________ wife of","resident of property bearing No.
+______ died on ________.
+2. That at the time o",ADDRESS,0.95,{{ADDRESS_2}}
+400,406,______,"liance: -
+1. That __________ wife of _________ resident of property bearing No.","died on ________.
+2. That at the time of her death _______ was the absolute/ so",ADDRESS,0.95,{{ADDRESS_3}}
+415,423,________,"at __________ wife of _________ resident of property bearing No.
+______ died on",".
+2. That at the time of her death _______ was the absolute/ sole owner of
+the p",ADDRESS,0.95,{{ADDRESS_4}}
+458,465,_______,"property bearing No.
+______ died on ________.
+2. That at the time of her death","was the absolute/ sole owner of
+the property bearing No. ______________________",BLANK,0.4,{{BLANK_1}}
+523,550,___________________________,"e of her death _______ was the absolute/ sole owner of
+the property bearing No.",".
+3. That __________ died intestate, that is, without making any 'Will' in the
+f",BLANK,0.4,{{BLANK_2}}
+560,570,__________,"te/ sole owner of
+the property bearing No. ___________________________.
+3. That","died intestate, that is, without making any 'Will' in the
+favour of any person(",BLANK,0.4,{{BLANK_3}}
+697,712,_______________,"ill' in the
+favour of any person(s) before or at the time of her death.
+4. That","died leaving behind the following legal heirs at
+the time of her death: -
+Relat",BLANK,0.4,{{BLANK_4}}
+853,860,_______,"her death: -
+Relation with deceased
+Name Residence
+
+5. That after the death of","it was orally agreed between you and
+my clients: -
+(i) That you will use the af",BLANK,0.4,{{BLANK_5}}
+969,976,_______,"you and
+my clients: -
+(i) That you will use the aforesaid property bearing no.","for
+the purpose of residence only till none of the legal heirs has any objectio",BLANK,0.4,{{BLANK_6}}
+1101,1107,______,"of the legal heirs has any objection to
+it.
+(ii) That any of the legal heirs of","may call upon the rest of the
+legal heirs to partition the aforesaid property b",BLANK,0.4,{{BLANK_7}}
+2167,2172,_____,"e, by means of this notice, call upon you to partition the property
+bearing no.","by meets and bound, and deliver the vacant possession of
+the shares of my afores",BLANK,0.4,{{BLANK_8}}

@@ -1,0 +1,75 @@
+start,end,matched_text,left_ctx,right_ctx,label,confidence,token
+592,612,____________________,"nloaded from LawRato.com - Consult the
+
+DRAFT OF SHAREHOLDERS AGREEMENT
+BETWEEN","AND
+____________________
+RE: Shares of ----------------------Pvt. Ltd.
+THIS AGR",BLANK,0.4,{{BLANK_1}}
+617,637,____________________,"- Consult the
+
+DRAFT OF SHAREHOLDERS AGREEMENT
+BETWEEN
+____________________
+AND","RE: Shares of ----------------------Pvt. Ltd.
+THIS AGREEMENT made the ____ day",DATE,0.95,{{DATE_1}}
+708,712,____,"_________
+RE: Shares of ----------------------Pvt. Ltd.
+THIS AGREEMENT made the","day of ______, 2003 BETWEEN MR.B residing at
+_____________________ (hereinafter",DATE,0.95,{{DATE_2}}
+720,726,______,": Shares of ----------------------Pvt. Ltd.
+THIS AGREEMENT made the ____ day of",", 2003 BETWEEN MR.B residing at
+_____________________ (hereinafter referred to a",DATE,0.95,{{DATE_3}}
+758,779,_____________________,"Ltd.
+THIS AGREEMENT made the ____ day of ______, 2003 BETWEEN MR.B residing at","(hereinafter referred to as ""A"") (which expression shall, unless repugnant
+to t",DATE,0.95,{{DATE_4}}
+997,1023,__________________________,"executors, administrators and assigns)
+of the First Part.
+And
+MR. B residing at","(hereinafter referred to as ""B"") (which expression
+shall, unless repugnant to th",NAME,0.95,{{NAME_1}}
+1222,1246,________________________,"nclude his heirs executors,
+administrators and assigns) of the Second Part.
+And","(P) LTD., a Company incorporated under the Companies Act, 1956
+and having its r",BLANK,0.4,{{BLANK_2}}
+1346,1367,_____________________,"incorporated under the Companies Act, 1956
+and having its registered office at","herein represented by its ___________
+(hereinafter referred to as ""XYZ"") which",BLANK,0.4,{{BLANK_3}}
+1394,1405,___________,having its registered office at _____________________ herein represented by its,"(hereinafter referred to as ""XYZ"") which expression shall, unless repugnant to",BLANK,0.4,{{BLANK_4}}
+2531,2547,________________,"as ""XYZ PVT LTD"".
+b. The registered office of the Company shall be situated at",", or at such
+other places as may be mutually agreed upon between the parties in",BLANK,0.4,{{BLANK_5}}
+3076,3087,Rs.________,"hout the consent of A hereto.
+2. The authorised share capital of the Company is","/- (Rupees
+___________________ only) consisting of ______________ (________) equ",BLANK,0.4,{{BLANK_6}}
+3098,3117,___________________,"hereto.
+2. The authorised share capital of the Company is Rs.________/- (Rupees","only) consisting of ______________ (________) equity shares of
+Rs.10/- (Rupees",PRICE,0.95,{{PRICE_1}}
+3138,3152,______________,"of the Company is Rs.________/- (Rupees
+___________________ only) consisting of","(________) equity shares of
+Rs.10/- (Rupees ten) each.
+3. The subscription by A",PRICE,0.95,{{PRICE_2}}
+3154,3162,________,"s Rs.________/- (Rupees
+___________________ only) consisting of ______________ (",") equity shares of
+Rs.10/- (Rupees ten) each.
+3. The subscription by A hereto to",PRICE,0.95,{{PRICE_3}}
+5256,5278,______________________,"mplemented in letter and spirit.
+7.
+a. The Auditors of the Company shall be M/s.",".
+b. The Auditors of the Company shall not be changed without the prior written",BLANK,0.4,{{BLANK_7}}
+6470,6480,__________,ther working capital to run an F & B Unit(s) at (Address of registered office).,"Bank had advanced loans of about Rs. 1,10,00,000/-(Rupees One Crore Ten
+Lakhs O",PRICE,0.95,{{PRICE_4}}
+6699,6707,Rs. ____,"e bringing further moneys
+upto Rs. (Rupees Only) to repay the loan. The Balance","/- has been secured with the
+collateral security provided B. XYZ have entered in",PRICE,0.95,{{PRICE_5}}
+7175,7191,________________,"titled to a percentage of
+the profit which shall not exceed Rs. ------/-(Rupees","Only) per month
+from XYZ out of his share of profit subject to the terms contai",PRICE,0.95,{{PRICE_6}}
+7446,7454,________,"ributable to A shall be
+utilized to repay the loans and interest outstanding to","Bank, and the amount of Rs.
+________ /- brought in by B and interest thereon, a",PRICE,0.95,{{PRICE_7}}
+7479,7491,"Rs.
+________","to repay the loans and interest outstanding to ________ Bank, and the amount of","/- brought in by B and interest thereon, and towards the working capital brough",PRICE,0.95,{{PRICE_8}}
+10699,10703,....,"shall be referred to the arbitration. The venue of such
+arbitration shall be in",", unless otherwise agreed in writing. Such arbitration shall be held
+under and i",BLANK,0.4,{{BLANK_8}}
